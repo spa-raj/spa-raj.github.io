@@ -16,6 +16,6 @@
     "node": ">=22"
   },
   "dependencies": {
-    "astro": "7.4.13"
+    "astro": "7.4.14"
   }
 }
