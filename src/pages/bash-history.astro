@@ -119,6 +119,7 @@ const fmtTime = (t: string | null) => {
         <p class="eyebrow">~/.bash_history · a roast</p>
         <h1 id="bh-heading"><span class="prompt" aria-hidden="true">$</span> history <span class="pipe">|</span> roast<span class="cursor" aria-hidden="true"></span></h1>
         <p class="lede">{fmt(total)} commands typed by me, {fmt(claudeTotal)} run by Claude on my behalf, and a disturbing amount of <code>sudo apt upgrade</code>. Every number here is real.</p>
+        <p class="bh-note">Bash only keeps my last 2,000 lines, so this is a recent slice. Most of my commits go through the IDE and Claude Code, not a hand-typed <code>git commit</code>.</p>
         <dl class="bh-stats">
           <div><dt>commands I typed</dt><dd>{fmt(total)}</dd></div>
           <div><dt>commands Claude ran</dt><dd>{fmt(claudeTotal)}</dd></div>
@@ -159,7 +160,7 @@ const fmtTime = (t: string | null) => {
 
           <article class="meme m-nahyeah">
             <p class="fmt">format: nah / yeah</p>
-            <div class="panel nah"><span class="hand" aria-hidden="true">✋</span><div><code>git commit</code><small>{gitCommit} times, ever</small></div></div>
+            <div class="panel nah"><span class="hand" aria-hidden="true">✋</span><div><code>git commit</code><small>{gitCommit} typed by hand</small></div></div>
             <div class="panel yeah"><span class="hand" aria-hidden="true">👉</span><div><code>sudo apt upgrade</code><small>{aptUpgrade} times and counting</small></div></div>
           </article>
 
@@ -179,7 +180,7 @@ const fmtTime = (t: string | null) => {
               <li><span>Codex</span><meter min="0" max="100" value={Math.min(100, Math.round((codexUpdate / Math.max(claudeUpdate, 1)) * 100))}></meter><b>{codexUpdate}</b></li>
               <li><span>My GitHub repos</span><meter min="0" max="100" value={Math.max(3, Math.round((gitPush / Math.max(claudeUpdate, 1)) * 100))}></meter><b>{gitPush}</b></li>
             </ul>
-            <p class="punch">My AI agents get patched more often than my code gets pushed. That's {fmt(updates)} updates against {gitPush} pushes.</p>
+            <p class="punch">My AI agents get patched more often than my code gets pushed. That's {fmt(updates)} updates against {gitPush} hand-typed pushes.</p>
           </article>
 
           <article class="meme m-lineup">
@@ -383,6 +384,7 @@ const fmtTime = (t: string | null) => {
   @media (prefers-color-scheme: dark) { :global(:root:not([data-theme="light"])) .bh { --pink-ink: #FF7AB6; } }
   :global(:root[data-theme="dark"]) .bh { --pink-ink: #FF7AB6; }
   .bh code { font-family: var(--font-mono); font-size: 0.92em; overflow-wrap: anywhere; }
+  .bh-note { margin-top: var(--space-s); max-width: 52ch; font-size: var(--step--1); color: var(--muted); }
   .bh-back { margin-bottom: var(--space-l); font: var(--step--1)/1.5 var(--font-mono); }
   .bh-hero h1 { font-family: var(--font-mono); letter-spacing: -0.03em; }
   .prompt { color: var(--accent); margin-inline-end: 0.3em; }
