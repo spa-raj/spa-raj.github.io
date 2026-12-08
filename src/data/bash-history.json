@@ -1,0 +1,7654 @@
+{
+ "generatedAt": "2026-12-08",
+ "raw": {
+  "bash": 1970,
+  "claudeCode": 1108,
+  "claudeDesktop": 75
+ },
+ "bash": [
+  [
+   "claude update",
+   1
+  ],
+  [
+   "cd IdeaProjects/vibevault-roadmap",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "claude",
+   1
+  ],
+  [
+   "git init",
+   1
+  ],
+  [
+   "claude",
+   1
+  ],
+  [
+   "git status",
+   1
+  ],
+  [
+   "git add src/",
+   1
+  ],
+  [
+   "git status",
+   1
+  ],
+  [
+   "git add CMakeLists.txt",
+   1
+  ],
+  [
+   "git status",
+   1
+  ],
+  [
+   "git add .",
+   1
+  ],
+  [
+   "git status",
+   1
+  ],
+  [
+   "git commit -s -m \"Intro to C++ - operators and comparison\"",
+   1
+  ],
+  [
+   "git status",
+   1
+  ],
+  [
+   "git push",
+   1
+  ],
+  [
+   "git add .",
+   1
+  ],
+  [
+   "git status",
+   1
+  ],
+  [
+   "git commit -s -m \"Init repo and added operators and comparison exercises to the intro dir\"",
+   1
+  ],
+  [
+   "git status",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "claude",
+   1
+  ],
+  [
+   "cd ..",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "git status",
+   1
+  ],
+  [
+   "git add  CPP_Intro/3_prime.cpp CPP_Intro/3_whileLoop.cpp",
+   1
+  ],
+  [
+   "git status",
+   1
+  ],
+  [
+   "git commit -s -m \"loops\"",
+   1
+  ],
+  [
+   "git push",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "cd IdeaProjects/vibevault-roadmap",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "claude",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo aptnupdate",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "cd IdeaProjects/vibevault-roadmap",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "claude",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "cd IdeaProjects/vibevault-roadmap",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "claude",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "cd IdeaProjects/vibevault-roadmap",
+   1
+  ],
+  [
+   "claude",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "cd IdeaProjects/vibevault-roadmap",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "claude",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt autoremove",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt autoremove",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude updat4",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "docker --version",
+   1
+  ],
+  [
+   "docker ps",
+   1
+  ],
+  [
+   "python --version",
+   1
+  ],
+  [
+   "python3 --version",
+   1
+  ],
+  [
+   "curl -LsSf https://astral.sh/uv/install.sh | sh",
+   1
+  ],
+  [
+   "uv tool install harbor",
+   1
+  ],
+  [
+   "uv tool upgrade harbor",
+   1
+  ],
+  [
+   "ls",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "ollama pull llama3.1:8b",
+   1
+  ],
+  [
+   "curl -fsSL https://ollama.com/install.sh | sh",
+   1
+  ],
+  [
+   "ollama pull llama3.1:8b",
+   1
+  ],
+  [
+   "docker --version",
+   1
+  ],
+  [
+   "docker ps",
+   1
+  ],
+  [
+   "python3 --version",
+   1
+  ],
+  [
+   "harbor --version",
+   1
+  ],
+  [
+   "curl -s http://localhost:11434/api/tags",
+   1
+  ],
+  [
+   "curl -s http://localhost:11434/api/tags | python3 -c   \"import sys,json; print([m['name'] for m in json.load(sys.stdin)['models']])\"",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "ls",
+   1
+  ],
+  [
+   "ls tasks",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt upgradesudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgraded",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt autoremove",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "docker ps",
+   1
+  ],
+  [
+   "ollama ps",
+   1
+  ],
+  [
+   "ollama list",
+   1
+  ],
+  [
+   "ollama rm llama3.1:8b",
+   1
+  ],
+  [
+   "sudo rm -rf /usr/share/ollama/.ollama/models",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt clean",
+   1
+  ],
+  [
+   "sudo apt autoremove --purge",
+   1
+  ],
+  [
+   "sudo journalctl --vacuum-size=100M",
+   1
+  ],
+  [
+   "docker system prune -a --volumes",
+   1
+  ],
+  [
+   "rm -rf ~/.cache/*",
+   1
+  ],
+  [
+   "sudo apt install ncdu",
+   1
+  ],
+  [
+   "sudo ncdu /",
+   1
+  ],
+  [
+   "ls",
+   1
+  ],
+  [
+   "ls cide",
+   1
+  ],
+  [
+   "ls code",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt remove --purge awscli",
+   1
+  ],
+  [
+   "sudo apt autoremove",
+   1
+  ],
+  [
+   "sudo snap remove aws-cli",
+   1
+  ],
+  [
+   "pip3 uninstall awscli",
+   1
+  ],
+  [
+   "sudo rm /usr/local/bin/aws",
+   1
+  ],
+  [
+   "sudo rm /usr/local/bin/aws_completer",
+   1
+  ],
+  [
+   "sudo rm -rf /usr/local/aws-cli",
+   1
+  ],
+  [
+   "rm -rf ~/.aws",
+   1
+  ],
+  [
+   "sudo snap remove code",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "claude update",
+   2
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgraded",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt autoremove",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "clera",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt autoremove",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "prime",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "reboot",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt autoremove",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "ps -a",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt autoremove",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "rebooy",
+   1
+  ],
+  [
+   "reboot",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt autoremove",
+   1
+  ],
+  [
+   "clera",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt autoremove",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt autoremove",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "curl -fsSL https://chatgpt.com/codex/install.sh | sh",
+   1
+  ],
+  [
+   "codex",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "codex update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt autoremove",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "dpkg --configure -a",
+   1
+  ],
+  [
+   "sudo dpkg --configure -a",
+   1
+  ],
+  [
+   "pro status --all",
+   1
+  ],
+  [
+   "cat /etc/*release*",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "codex update",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt autoremove",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "codex update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt autoremove",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt autoremove",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "codex update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt autoremove",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "codex update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt autoremove",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "codex update",
+   1
+  ],
+  [
+   "cleatr",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt autremove",
+   1
+  ],
+  [
+   "sudo apt autoremove",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "codex update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "codex update",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt autoremove",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "codex update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "codex update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "codex update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt autoremove",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "codex update",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt ugrade",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "codex update",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "sudo apt autoremove",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo dpkg --configure -a",
+   1
+  ],
+  [
+   "sudo apt -f install",
+   1
+  ],
+  [
+   "sudo apt remove mysql-community-client-plugins",
+   1
+  ],
+  [
+   "sudo apt purge mysql-community-client mysql-community-server mysql-server-8.0",
+   1
+  ],
+  [
+   "dpkg -l | grep mysql     # everything should show \"ii\"",
+   1
+  ],
+  [
+   "sudo systemctl status mysql",
+   1
+  ],
+  [
+   "sudo mkdir -p /etc/apt/sources.list.d.bak",
+   1
+  ],
+  [
+   "sudo mv /etc/apt/sources.list.d/*.list.migrate /etc/apt/sources.list.d/*.list.disabled /etc/apt/sources.list.d.bak/",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "cd /etc/apt/sources.list.d",
+   1
+  ],
+  [
+   "sudo tee docker.sources >/dev/null <<'EOF'",
+   1
+  ],
+  [
+   "sudo tee github-cli.sources >/dev/null <<'EOF'",
+   1
+  ],
+  [
+   "sudo tee google-cloud-sdk.sources >/dev/null <<'EOF'",
+   1
+  ],
+  [
+   "sudo tee hashicorp.sources >/dev/null <<'EOF'",
+   1
+  ],
+  [
+   "sudo tee helm-stable-debian.sources >/dev/null <<'EOF",
+   1
+  ],
+  [
+   "sudo tee k6.sources >/dev/null <<'EOF'",
+   1
+  ],
+  [
+   "sudo tee kubernetes.sources >/dev/null <<'EOF'",
+   1
+  ],
+  [
+   "sudo tee mongodb-org-8.0.sources >/dev/null <<'EOF'",
+   1
+  ],
+  [
+   "sudo tee neo4j.sources >/dev/null <<'EOF'",
+   1
+  ],
+  [
+   "sudo tee redis.sources >/dev/null <<'EOF'",
+   1
+  ],
+  [
+   "sudo tee confluent-cli.sources >/dev/null <<'EOF'",
+   1
+  ],
+  [
+   "sudo tee antigravity.sources >/dev/null <<'EOF'",
+   1
+  ],
+  [
+   "sudo tee screenrec.sources >/dev/null <<'EOF'",
+   1
+  ],
+  [
+   "sudo mkdir -p /etc/apt/sources.list.d.bak",
+   1
+  ],
+  [
+   "sudo mv *.list.migrate *.list.disabled /etc/apt/sources.list.d.bak/",
+   1
+  ],
+  [
+   "cd ~",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo tee docker.sources >/dev/null <<'EOF'",
+   1
+  ],
+  [
+   "sudo tee github-cli.sources >/dev/null <<'EOF'",
+   1
+  ],
+  [
+   "sudo tee google-cloud-sdk.sources >/dev/null <<'EOF'",
+   1
+  ],
+  [
+   "sudo tee hashicorp.sources >/dev/null <<'EOF'",
+   1
+  ],
+  [
+   "sudo tee helm-stable-debian.sources >/dev/null <<'EOF'",
+   1
+  ],
+  [
+   "sudo tee k6.sources >/dev/null <<'EOF'",
+   1
+  ],
+  [
+   "sudo tee kubernetes.sources >/dev/null <<'EOF'",
+   1
+  ],
+  [
+   "sudo tee mongodb-org-8.0.sources >/dev/null <<'EOF'",
+   1
+  ],
+  [
+   "sudo tee neo4j.sources >/dev/null <<'EOF'",
+   1
+  ],
+  [
+   "sudo tee redis.sources >/dev/null <<'EOF'",
+   1
+  ],
+  [
+   "sudo tee confluent-cli.sources >/dev/null <<'EOF'",
+   1
+  ],
+  [
+   "sudo tee antigravity.sources >/dev/null <<'EOF'",
+   1
+  ],
+  [
+   "sudo tee screenrec.sources >/dev/null <<'EOF'",
+   1
+  ],
+  [
+   "sudo mkdir -p /etc/apt/sources.list.d.bak",
+   1
+  ],
+  [
+   "sudo mv *.list.migrate *.list.disabled /etc/apt/sources.list.d.bak/",
+   1
+  ],
+  [
+   "cd ~",
+   1
+  ],
+  [
+   "sudo apt update",
+   3
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt autoremove",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "hash -r",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt upgrade --all",
+   1
+  ],
+  [
+   "sudo apt upgrade --force",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "claude",
+   1
+  ],
+  [
+   "curl -fsSL https://claude.ai/install.sh | bash",
+   1
+  ],
+  [
+   "claude",
+   1
+  ],
+  [
+   "claude install",
+   1
+  ],
+  [
+   "curl -fsSL https://claude.ai/install.sh | bash",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "hash -r",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "uv run python 01_hello_world_env_setup.py",
+   1
+  ],
+  [
+   "uv run python 02_summary_chain_openai.py",
+   1
+  ],
+  [
+   "cd ..",
+   1
+  ],
+  [
+   "aws configure sso --profile vibevault-dev",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt autoremove",
+   1
+  ],
+  [
+   "claude upate",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "codex update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt install python3-pip",
+   1
+  ],
+  [
+   "! uv tool install awscli",
+   1
+  ],
+  [
+   "! uv tool uninstall awscli",
+   1
+  ],
+  [
+   "curl -fsSL https://awscli.amazonaws.com/v2/install.sh | bash",
+   1
+  ],
+  [
+   "curl -fsSL https://awscli.amazonaws.com/v2/install.sh | sudo bash -s -- --system",
+   1
+  ],
+  [
+   "aws --version",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "codex update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt install curl gnupg",
+   1
+  ],
+  [
+   "sudo apt update && sudo apt install claude-desktop",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "claude-desktop",
+   1
+  ],
+  [
+   "ls",
+   1
+  ],
+  [
+   "cd IdeaProjects",
+   1
+  ],
+  [
+   "ls",
+   1
+  ],
+  [
+   "cd vibevault",
+   1
+  ],
+  [
+   "ls",
+   1
+  ],
+  [
+   "cd ..",
+   1
+  ],
+  [
+   "cd vibevault-roadmap",
+   1
+  ],
+  [
+   "ls",
+   1
+  ],
+  [
+   "cd ....",
+   1
+  ],
+  [
+   "cd ../..",
+   1
+  ],
+  [
+   "cd Desktop",
+   1
+  ],
+  [
+   "ls",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "claude",
+   1
+  ],
+  [
+   "cd ..",
+   1
+  ],
+  [
+   "ls",
+   1
+  ],
+  [
+   "cd IdeaProjects/vibevault-roadmap",
+   1
+  ],
+  [
+   "cladude",
+   1
+  ],
+  [
+   "claude",
+   1
+  ],
+  [
+   "cd ../../Desktop",
+   1
+  ],
+  [
+   "claude",
+   1
+  ],
+  [
+   "ls",
+   1
+  ],
+  [
+   "cd class5/",
+   1
+  ],
+  [
+   "ls",
+   1
+  ],
+  [
+   "cd class5/",
+   1
+  ],
+  [
+   "ls",
+   1
+  ],
+  [
+   "cd deskbuddy/",
+   1
+  ],
+  [
+   "ls",
+   1
+  ],
+  [
+   "docker run agent/",
+   1
+  ],
+  [
+   "cd agent/",
+   1
+  ],
+  [
+   "ls",
+   1
+  ],
+  [
+   "cd ..",
+   1
+  ],
+  [
+   "docker build agent/",
+   1
+  ],
+  [
+   "docker build tools/",
+   1
+  ],
+  [
+   "docker compose",
+   1
+  ],
+  [
+   "docker compose .",
+   1
+  ],
+  [
+   "docker compose up",
+   1
+  ],
+  [
+   "curl http://localhost:9000/",
+   1
+  ],
+  [
+   "curl http://localhost:7000/",
+   1
+  ],
+  [
+   "docker compose exec agent python -c \"import httpx; print(httpx.get('http://tools:7000/').json())\"",
+   1
+  ],
+  [
+   "docker compose down",
+   1
+  ],
+  [
+   "docker compose up",
+   1
+  ],
+  [
+   "docker compose logs -f",
+   1
+  ],
+  [
+   "docker compose down",
+   1
+  ],
+  [
+   "docker compose up -d",
+   1
+  ],
+  [
+   "docker compose down -v",
+   1
+  ],
+  [
+   "docker images",
+   1
+  ],
+  [
+   "docker images delete  d324b0f7ed24 0b2a5c6e5be1 4df5c34dc412",
+   1
+  ],
+  [
+   "docker images help",
+   1
+  ],
+  [
+   "docker images --help",
+   1
+  ],
+  [
+   "docker images rm d324b0f7ed24 0b2a5c6e5be1 4df5c34dc412",
+   1
+  ],
+  [
+   "docker images rm d324b0f7ed24",
+   1
+  ],
+  [
+   "docker image rm d324b0f7ed24",
+   1
+  ],
+  [
+   "docker image rm d324b0f7ed24 0b2a5c6e5be1 4df5c34dc412",
+   1
+  ],
+  [
+   "docker images ls",
+   1
+  ],
+  [
+   "docker image ls",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "cd ../../..",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "codex update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "uv sync",
+   1
+  ],
+  [
+   "python upgrade",
+   1
+  ],
+  [
+   "python3 upgrade",
+   1
+  ],
+  [
+   "cd AI-infusion/Day-1",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "uv sync",
+   1
+  ],
+  [
+   "cd ..",
+   1
+  ],
+  [
+   "uv add dotenv",
+   1
+  ],
+  [
+   "uv add openai",
+   1
+  ],
+  [
+   "uv sync",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "claude",
+   1
+  ],
+  [
+   "uv add bs4",
+   1
+  ],
+  [
+   "uv add requests",
+   1
+  ],
+  [
+   "uv add gradio",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt updat",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "codex updat",
+   1
+  ],
+  [
+   "codex update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt autoremove",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "codex update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt-get install -y network-manager-openvpn-gnome",
+   1
+  ],
+  [
+   "ns lookup",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "codex update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "codex update",
+   1
+  ],
+  [
+   "clear",
+   2
+  ],
+  [
+   "uv sync requirements.txt",
+   1
+  ],
+  [
+   "uv add requirements.txt",
+   1
+  ],
+  [
+   "uv add -r requirements.txt",
+   1
+  ],
+  [
+   "uv add --dev",
+   1
+  ],
+  [
+   "claude",
+   2
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "uv init --bare --no-workspace",
+   1
+  ],
+  [
+   "uv add -r requirements.txt",
+   1
+  ],
+  [
+   "uv add --dev -r requirements.txt",
+   1
+  ],
+  [
+   "source .venv/bin/activate",
+   1
+  ],
+  [
+   "uv add boto3-stubs~=1.43.123",
+   1
+  ],
+  [
+   "uv add --dev boto3-stubs~=1.43.123",
+   1
+  ],
+  [
+   "python3 agent_app.py",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "codex update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "cd Downloads",
+   1
+  ],
+  [
+   "sudo apt install libxcb-xinerama0 libxcb-cursor0 libnss3 libxcb-icccm4 libxcb-keysyms1",
+   1
+  ],
+  [
+   "sudo pacman -S libxinerama xcb-util-cursor nss",
+   1
+  ],
+  [
+   "sudo apt install pacman",
+   1
+  ],
+  [
+   "sudo pacman -S libxinerama xcb-util-cursor nss",
+   1
+  ],
+  [
+   "tar xaf Downloads/anki-2X.XX-linux-x86_64.tar.zst",
+   1
+  ],
+  [
+   "cd anki-linux-2X.XX-*",
+   1
+  ],
+  [
+   "sudo ./install.sh",
+   1
+  ],
+  [
+   "ls | grep anki",
+   1
+  ],
+  [
+   "tar xaf anki-26.09.3-linux-x86_64.tar.zst",
+   1
+  ],
+  [
+   "ls",
+   1
+  ],
+  [
+   "ls | grep anki",
+   1
+  ],
+  [
+   "rm anki-25.02-linux-qt6",
+   1
+  ],
+  [
+   "rm -r anki-25.02-linux-qt6",
+   1
+  ],
+  [
+   "ls | grep anki",
+   1
+  ],
+  [
+   "tar -xvf anki-26.9.3-linux-x86_64.tar",
+   1
+  ],
+  [
+   "cd anki-26.9.3-linux-x86_64.tar",
+   1
+  ],
+  [
+   "ls",
+   1
+  ],
+  [
+   "sudo ./install.sh",
+   1
+  ],
+  [
+   "anki",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt updaet",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt-mark unhold kubeadm",
+   1
+  ],
+  [
+   "sudo apt-get update && sudo apt-get install -y kubeadm='1.37.x-*'",
+   1
+  ],
+  [
+   "sudo apt-mark hold kubeadm",
+   1
+  ],
+  [
+   "minikube version",
+   1
+  ],
+  [
+   "minikube update",
+   1
+  ],
+  [
+   "minikube update-check",
+   1
+  ],
+  [
+   "minikube update-context",
+   1
+  ],
+  [
+   "kubectl version",
+   1
+  ],
+  [
+   "minikube kubernetes-list",
+   1
+  ],
+  [
+   "minikube start --kubernetes-version=v1.31.0",
+   1
+  ],
+  [
+   "docker system prune",
+   1
+  ],
+  [
+   "docker images",
+   1
+  ],
+  [
+   "docker rmi df72754dcb7f",
+   1
+  ],
+  [
+   "minikube stop",
+   1
+  ],
+  [
+   "minikube delete",
+   1
+  ],
+  [
+   "docker rmi df72754dcb7f",
+   1
+  ],
+  [
+   "docker images",
+   1
+  ],
+  [
+   "docker list",
+   1
+  ],
+  [
+   "docker --help",
+   1
+  ],
+  [
+   "claude",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt upgrade kubectl",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "codex update",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "claude",
+   1
+  ],
+  [
+   "kubectl version",
+   1
+  ],
+  [
+   "minikube status",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "claude",
+   2
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "codex uopdate",
+   1
+  ],
+  [
+   "codex update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt upgrade --force",
+   1
+  ],
+  [
+   "sudo apt upgrade --help",
+   1
+  ],
+  [
+   "sudo apt autoremove",
+   1
+  ],
+  [
+   "sudo apt modernize-sources",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "codex update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "shutdown",
+   1
+  ],
+  [
+   "shutdown now",
+   1
+  ],
+  [
+   "claude",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt autoremove",
+   1
+  ],
+  [
+   "claude",
+   1
+  ],
+  [
+   "rm -rf ~/.cache/JetBrains/{CLion,IntelliJIdea,PyCharm,WebStorm}2026.2        ~/.local/share/JetBrains/{CLion,IntelliJIdea,PyCharm,WebStorm}2026.2",
+   1
+  ],
+  [
+   "npm cache clean --force        # ~15 GB",
+   1
+  ],
+  [
+   "go clean -modcache             # several GB",
+   1
+  ],
+  [
+   "uv cache clean; pip cache purge",
+   1
+  ],
+  [
+   "sudo snap set system refresh.retain=2",
+   1
+  ],
+  [
+   "snap list --all | awk '/disabled/{print $1, $3}' | while read n r; do sudo snap remove \"$n\" --revision=\"$r\"; done",
+   1
+  ],
+  [
+   "flatpak uninstall --unused",
+   1
+  ],
+  [
+   "sudo journalctl --vacuum-size=100M",
+   1
+  ],
+  [
+   "sudo apt clean && sudo apt autoremove --purge",
+   1
+  ],
+  [
+   "docker volume prune",
+   1
+  ],
+  [
+   "sudo apt install earlyoom",
+   1
+  ],
+  [
+   "sudo snap remove --purge slack",
+   1
+  ],
+  [
+   "sudo apt purge obs-studio obs-backgroundremoval mysql-testsuite helm   # helm: if keeping v3",
+   1
+  ],
+  [
+   "sudo snap remove --purge curl helm",
+   1
+  ],
+  [
+   "sudo snap remove --purge gnome-3-28-1804 gnome-3-34-1804 gnome-3-38-2004",
+   1
+  ],
+  [
+   "sudo snap remove --purge core18 core20",
+   1
+  ],
+  [
+   "sudo apt autoremove --purge",
+   1
+  ],
+  [
+   "rm -rf ~/.vscode ~/.config/Code ~/Cursor-0.49.6-x86_64.AppImage",
+   1
+  ],
+  [
+   "sudo apt status",
+   1
+  ],
+  [
+   "source ~/.bashrc",
+   1
+  ],
+  [
+   "mem",
+   1
+  ],
+  [
+   "sudo apt purge pacman && sudo apt autoremove --purge",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "codex update",
+   1
+  ],
+  [
+   "sudo apt purge mongodb-compass && sudo apt autoremove --purge",
+   1
+  ],
+  [
+   "rm -rf ~/.config/\"MongoDB Compass\" ~/.mongodb/compass",
+   1
+  ],
+  [
+   "rm -f ~/Downloads/mongodb-compass_*.deb",
+   1
+  ],
+  [
+   "mem",
+   1
+  ],
+  [
+   "sudo apt purge windscribe && sudo apt autoremove --purge",
+   1
+  ],
+  [
+   "rm -rf ~/.config/Windscribe ~/.local/share/Windscribe",
+   1
+  ],
+  [
+   "sudo rm -rf /opt/windscribe /etc/windscribe",
+   1
+  ],
+  [
+   "ping -c 3 google.com",
+   1
+  ],
+  [
+   "mem",
+   1
+  ],
+  [
+   "rm ~/Downloads/mongodb-compass_1.46.5_amd64.deb",
+   1
+  ],
+  [
+   "mem",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "claude",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "claude",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "mem",
+   1
+  ],
+  [
+   "mkdir -p ~/.local/share/applications ~/.local/share/icons",
+   1
+  ],
+  [
+   "update-desktop-database ~/.local/share/applications",
+   1
+  ],
+  [
+   "TARGET_DIR=\"$HOME/.local/bin\"",
+   1
+  ],
+  [
+   "DEST_FILE=\"$TARGET_DIR/koreader.AppImage\"",
+   1
+  ],
+  [
+   "mkdir -p \"$TARGET_DIR\"",
+   1
+  ],
+  [
+   "echo \"Downloading KOReader AppImage...\"",
+   1
+  ],
+  [
+   "if wget -O \"$DEST_FILE\" \"$APPIMAGE_URL\"; then     echo \"Download complete.\"; else     echo \"Download failed. Please check your internet connection and the URL.\";     exit 1; fi",
+   1
+  ],
+  [
+   "TARGET_DIR=\"$HOME/.local/bin\"",
+   1
+  ],
+  [
+   "DEST_FILE=\"$TARGET_DIR/koreader.AppImage\"",
+   1
+  ],
+  [
+   "mkdir -p \"$TARGET_DIR\"",
+   1
+  ],
+  [
+   "echo \"Downloading KOReader AppImage...\"",
+   1
+  ],
+  [
+   "if wget -O \"$DEST_FILE\" \"$APPIMAGE_URL\"; then     echo \"Download complete.\"; else     echo \"Download failed. Please check your internet connection and the URL.\";     exit 1; fi",
+   1
+  ],
+  [
+   "claude",
+   1
+  ],
+  [
+   "! sudo apt-get install -y /tmp/tmp.JE4IiIXfEP/koreader_2026.07.1-1_amd64.deb",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "codex update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "mem",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "mem",
+   1
+  ],
+  [
+   "claude",
+   1
+  ],
+  [
+   "aws sts get-caller-identity --profile builder",
+   1
+  ],
+  [
+   "ls",
+   1
+  ],
+  [
+   "cd Desktop",
+   1
+  ],
+  [
+   "ls",
+   2
+  ],
+  [
+   "mem",
+   1
+  ],
+  [
+   "shutdown now",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "codex update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "source <(helm completion bash)",
+   1
+  ],
+  [
+   "helm completion bash > /etc/bash_completion.d/helm",
+   1
+  ],
+  [
+   "sudo helm completion bash > /etc/bash_completion.d/helm",
+   1
+  ],
+  [
+   "helm completion bash -h",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "mem",
+   1
+  ],
+  [
+   "k api-resources",
+   1
+  ],
+  [
+   "minikube start",
+   1
+  ],
+  [
+   "k version",
+   1
+  ],
+  [
+   "k api-resources",
+   1
+  ],
+  [
+   "echo $do",
+   1
+  ],
+  [
+   "source <(kubectl completion bash) # set up autocomplete in bash into the current shell, bash-completion package should be installed first.",
+   1
+  ],
+  [
+   "echo \"source <(kubectl completion bash)\" >> ~/.bashrc # add autocomplete permanently to your bash shell.",
+   1
+  ],
+  [
+   "k config view",
+   1
+  ],
+  [
+   "k config get-contextg",
+   1
+  ],
+  [
+   "k config get-context",
+   1
+  ],
+  [
+   "k config get-contexts",
+   1
+  ],
+  [
+   "k api-resources -o wide",
+   1
+  ],
+  [
+   "vi ~/.vimrc",
+   1
+  ],
+  [
+   "k explain pod.spec.containers.livenessProbe",
+   1
+  ],
+  [
+   "k explain pod.spec.containers.livenessProbe.exec",
+   1
+  ],
+  [
+   "k explain pod.spec.containers.livenessProbe --recursive",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "clsude update",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "codex update",
+   1
+  ],
+  [
+   "claude",
+   1
+  ],
+  [
+   "mem",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude",
+   1
+  ],
+  [
+   "mem",
+   1
+  ],
+  [
+   "mem disk gpu",
+   1
+  ],
+  [
+   "mem disk cpu",
+   1
+  ],
+  [
+   "mem",
+   1
+  ],
+  [
+   "mem -w 1",
+   1
+  ],
+  [
+   "mem --why",
+   1
+  ],
+  [
+   "rm -rf ~/.m2/repository",
+   1
+  ],
+  [
+   "docker system prune",
+   1
+  ],
+  [
+   "mem --json",
+   1
+  ],
+  [
+   "mem -h",
+   1
+  ],
+  [
+   "mem ram",
+   1
+  ],
+  [
+   "mem RAM and swap",
+   1
+  ],
+  [
+   "mem -n 5",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "mem --why disk",
+   1
+  ],
+  [
+   "ls",
+   1
+  ],
+  [
+   "mem --why ram",
+   1
+  ],
+  [
+   "aws sts get-caller-identity --profile builder",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "codex update",
+   1
+  ],
+  [
+   "claude",
+   1
+  ],
+  [
+   "speed test",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "codex update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "cd ~/PycharmProjects/AI Bootcamp/vendor-verdict",
+   1
+  ],
+  [
+   "cd ../../..",
+   1
+  ],
+  [
+   "cd vendor-verdict/",
+   1
+  ],
+  [
+   "uv sync",
+   1
+  ],
+  [
+   "source ../.venv/bin/activate",
+   1
+  ],
+  [
+   "solution/evaluate.py --baseline",
+   1
+  ],
+  [
+   "python solution/evaluate.py --baseline",
+   1
+  ],
+  [
+   "python solution/inspect_case.py c0001 --pages",
+   1
+  ],
+  [
+   "python solution/evaluate.py",
+   1
+  ],
+  [
+   "python solution/evaluate.py --off identity_gate",
+   1
+  ],
+  [
+   "python solution/evaluate.py --off identity_gate --show SEC-4.2",
+   1
+  ],
+  [
+   "python solution/predict.py --split test --out solution/out/submission.csv",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude updaet",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "ls",
+   1
+  ],
+  [
+   "cd PyCharmProjects",
+   1
+  ],
+  [
+   "cd PycharmProjects",
+   1
+  ],
+  [
+   "ls",
+   1
+  ],
+  [
+   "cd 'AI Bootcamp'",
+   1
+  ],
+  [
+   "sudo install kaggle",
+   1
+  ],
+  [
+   "pip install kaggle",
+   1
+  ],
+  [
+   "sudo apt install kaggle",
+   1
+  ],
+  [
+   "kaggle competitions list",
+   1
+  ],
+  [
+   "pip install kaggle",
+   1
+  ],
+  [
+   "pip install kaggle install kaggle",
+   1
+  ],
+  [
+   "apt install python3-kaggle",
+   1
+  ],
+  [
+   "sudo apt install python3-kaggle",
+   1
+  ],
+  [
+   "uv add kaggle",
+   1
+  ],
+  [
+   "uv sync",
+   1
+  ],
+  [
+   "kaggle competitions list",
+   1
+  ],
+  [
+   "cd Bootcamp_14th & 15th Nov",
+   1
+  ],
+  [
+   "cd \"Bootcamp_14th & 15th Nov\"",
+   1
+  ],
+  [
+   "uv sync -r requirements.txt",
+   1
+  ],
+  [
+   "uv sync --help",
+   1
+  ],
+  [
+   "claude",
+   1
+  ],
+  [
+   "cd ..",
+   1
+  ],
+  [
+   "cd \"Bootcamp_14th & 15th Nov\"",
+   1
+  ],
+  [
+   "uv add -r /00_Setup/requirements.txt",
+   1
+  ],
+  [
+   "uv add -r 00_Setup/requirements.txt",
+   1
+  ],
+  [
+   "python 00_Setup/check_setup.py",
+   1
+  ],
+  [
+   "python3 00_Setup/check_setup.py",
+   1
+  ],
+  [
+   "uv init --bare",
+   1
+  ],
+  [
+   "uv add -r 00_Setup/requirements.txt",
+   1
+  ],
+  [
+   "uv init --bare --name \"Bootcamp_14th & 15th Nov\"",
+   1
+  ],
+  [
+   "uv init --bare --name \"Nov_14_15\"",
+   1
+  ],
+  [
+   "uv add -r 00_Setup/requirements.txt",
+   1
+  ],
+  [
+   "python3 00_Setup/check_setup.py",
+   1
+  ],
+  [
+   "uv run python 00_Setup/check_setup.py",
+   1
+  ],
+  [
+   "cd \"~/PycharmProjects/AI Bootcamp\"",
+   1
+  ],
+  [
+   "rm -rf .venv",
+   1
+  ],
+  [
+   "uv sync --all-packages",
+   1
+  ],
+  [
+   "claude",
+   1
+  ],
+  [
+   "uv sync",
+   1
+  ],
+  [
+   "claude",
+   1
+  ],
+  [
+   "cd AI-Bootcamp/",
+   1
+  ],
+  [
+   "ls",
+   1
+  ],
+  [
+   "uv sync --all-packages",
+   1
+  ],
+  [
+   "uv lock && uv sync",
+   1
+  ],
+  [
+   "cd Bootcamp-14th-15th-Nov",
+   1
+  ],
+  [
+   "cd \"Bootcamp-14th-15th-Nov\"",
+   1
+  ],
+  [
+   "cd ..",
+   1
+  ],
+  [
+   "ls",
+   1
+  ],
+  [
+   "cd AI-Bootcamp/",
+   1
+  ],
+  [
+   "ls",
+   1
+  ],
+  [
+   "claude",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "codex update",
+   1
+  ],
+  [
+   "mem",
+   1
+  ],
+  [
+   "uv run python 00_Setup/check_setup.py",
+   1
+  ],
+  [
+   "for d in part-[2-8]-*; do     printf '%s: ' \"$d\";     ls -A \"$d\" | wc -l;   done",
+   1
+  ],
+  [
+   "cd ~/codex-course/workshop || exit 1",
+   1
+  ],
+  [
+   "node --version",
+   1
+  ],
+  [
+   "npm --version",
+   1
+  ],
+  [
+   "docker --version",
+   1
+  ],
+  [
+   "git version",
+   1
+  ],
+  [
+   "sudo apt git update",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt install --only-upgrade git",
+   1
+  ],
+  [
+   "git --version",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "code --version",
+   1
+  ],
+  [
+   "sudo apt install ~/Downloads/chatgpt_amd64.deb",
+   1
+  ],
+  [
+   "chatgpt",
+   1
+  ],
+  [
+   "cd ~/codex-course/workshop",
+   1
+  ],
+  [
+   "ls",
+   1
+  ],
+  [
+   "cd workshop/",
+   1
+  ],
+  [
+   "for d in part-[2-8]-*; do     printf '%s: ' \"$d\";     ls -A \"$d\" | wc -l;   done",
+   1
+  ],
+  [
+   "cd ..",
+   1
+  ],
+  [
+   "mkdir -p /auctionhouse-throwaway",
+   1
+  ],
+  [
+   "mkdir /auctionhouse-throwaway",
+   1
+  ],
+  [
+   "mkdir auctionhouse-throwaway",
+   1
+  ],
+  [
+   "npm ci",
+   1
+  ],
+  [
+   "npm run dev",
+   1
+  ],
+  [
+   "npm run build",
+   1
+  ],
+  [
+   "npm run preview",
+   1
+  ],
+  [
+   "npm install",
+   1
+  ],
+  [
+   "npm start",
+   1
+  ],
+  [
+   "cd part-1-foundation",
+   1
+  ],
+  [
+   "cd workshop/part-1-foundation",
+   1
+  ],
+  [
+   "npm install",
+   1
+  ],
+  [
+   "npm audit fix",
+   1
+  ],
+  [
+   "npm start",
+   1
+  ],
+  [
+   "git status",
+   1
+  ],
+  [
+   "git add -A",
+   1
+  ],
+  [
+   "git commit -m \"Part 2 slice 2: post auctions\"",
+   1
+  ],
+  [
+   "git status",
+   1
+  ],
+  [
+   "git push",
+   1
+  ],
+  [
+   "git add -A",
+   1
+  ],
+  [
+   "git commit -m \"Part 2 slice 3: bidding rules\"",
+   1
+  ],
+  [
+   "git status",
+   1
+  ],
+  [
+   "git push",
+   1
+  ],
+  [
+   "git pull --rebase",
+   1
+  ],
+  [
+   "git add -A",
+   1
+  ],
+  [
+   "git commit -m \"Part 2: bidding war reproduces concurrency defect\"",
+   1
+  ],
+  [
+   "git status",
+   1
+  ],
+  [
+   "git pull --rebase",
+   1
+  ],
+  [
+   "git status",
+   1
+  ],
+  [
+   "git push",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "mem",
+   1
+  ],
+  [
+   "ls",
+   1
+  ],
+  [
+   "cd PycharmProjects",
+   1
+  ],
+  [
+   "cd auction-website",
+   1
+  ],
+  [
+   "ls",
+   1
+  ],
+  [
+   "cd PythonProject",
+   1
+  ],
+  [
+   "ls",
+   1
+  ],
+  [
+   "cd auction-website",
+   1
+  ],
+  [
+   "codex",
+   1
+  ],
+  [
+   "cd ..",
+   1
+  ],
+  [
+   "ls",
+   1
+  ],
+  [
+   "ls auction-website",
+   1
+  ],
+  [
+   "ls",
+   1
+  ],
+  [
+   "ls codex-course",
+   1
+  ],
+  [
+   "rm auction-website",
+   1
+  ],
+  [
+   "rm rf auction-website",
+   1
+  ],
+  [
+   "rm -r auction-website",
+   1
+  ],
+  [
+   "ls codex-course",
+   1
+  ],
+  [
+   "l",
+   1
+  ],
+  [
+   "sls",
+   1
+  ],
+  [
+   "l;s",
+   1
+  ],
+  [
+   "ls",
+   1
+  ],
+  [
+   "cd codex-course",
+   1
+  ],
+  [
+   "claude",
+   1
+  ],
+  [
+   "cd ..",
+   1
+  ],
+  [
+   "jetbrains-toolbox --minimize",
+   1
+  ],
+  [
+   "uv cache clean",
+   1
+  ],
+  [
+   "docker system prune -a",
+   1
+  ],
+  [
+   "delete old-version folders in ~/.cache/JetBrains",
+   1
+  ],
+  [
+   "rm -rf ~/.cache/codex-runtimes",
+   1
+  ],
+  [
+   "rm -rf ~/.cache/tracker3",
+   1
+  ],
+  [
+   "rm -rf ~/.cache/pkg",
+   1
+  ],
+  [
+   "rm -rf ~/.cache/puppeteer",
+   1
+  ],
+  [
+   "npm cache clean --force",
+   1
+  ],
+  [
+   "npm cache clean",
+   1
+  ],
+  [
+   "snap list --all | awk '/disabled/{print $1, $3}' | while read n r; do sudo snap remove \"$n\" --revision=\"$r\"; done",
+   1
+  ],
+  [
+   "rm -rf ~/.gradle/caches",
+   1
+  ],
+  [
+   "sudo apt clean",
+   1
+  ],
+  [
+   "rm -rf ~/.cache/gnome-software",
+   1
+  ],
+  [
+   "huggingface-cli delete-cache",
+   1
+  ],
+  [
+   "sudo apt install huggingface-cli",
+   1
+  ],
+  [
+   "rm -rf ~/.cache/Codex",
+   1
+  ],
+  [
+   "rm -rf ~/.cache/node-gyp",
+   1
+  ],
+  [
+   "claude",
+   1
+  ],
+  [
+   "ls",
+   1
+  ],
+  [
+   "cd PycharmProjects",
+   1
+  ],
+  [
+   "ls",
+   1
+  ],
+  [
+   "cd PythonProject",
+   1
+  ],
+  [
+   "ls",
+   1
+  ],
+  [
+   "cd codex-course",
+   1
+  ],
+  [
+   "git status",
+   1
+  ],
+  [
+   "git pull --rebase",
+   1
+  ],
+  [
+   "codex logout",
+   1
+  ],
+  [
+   "npx skills@latest add schneidenbach/skills",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "GET http://localhost:5102/users",
+   1
+  ],
+  [
+   "ls",
+   1
+  ],
+  [
+   "cd workshop",
+   1
+  ],
+  [
+   "cd part-2-create-auction-and-bid",
+   1
+  ],
+  [
+   "npm install",
+   1
+  ],
+  [
+   "npm start",
+   1
+  ],
+  [
+   "curl -sS http://localhost:3102/api/health | python3 -m json.tool",
+   1
+  ],
+  [
+   "curl -sS http://localhost:3102/api/users | python3 -m json.tool",
+   1
+  ],
+  [
+   "curl -sS http://localhost:3102/api/auctions | python3 -m json.tool",
+   1
+  ],
+  [
+   "curl -sS http://localhost:3102/api/health | python3 -m json.tool",
+   1
+  ],
+  [
+   "curl -sS http://localhost:3102/api/users | python3 -m json.tool",
+   1
+  ],
+  [
+   "curl -sS http://localhost:3102/api/auctions | python3 -m json.tool",
+   1
+  ],
+  [
+   "npm test",
+   1
+  ],
+  [
+   "npm run build",
+   1
+  ],
+  [
+   "npm test",
+   1
+  ],
+  [
+   "npm run build",
+   1
+  ],
+  [
+   "npm test",
+   1
+  ],
+  [
+   "npm run build",
+   1
+  ],
+  [
+   "BIDDING_WAR_HOLD_MS=1800000 npm run test:bidding-war",
+   1
+  ],
+  [
+   "mem",
+   1
+  ],
+  [
+   "mem --why",
+   1
+  ],
+  [
+   "jetbrains-toolbox --minimize",
+   1
+  ],
+  [
+   "mem",
+   1
+  ],
+  [
+   "mem --why",
+   1
+  ],
+  [
+   "~/clean-jetbrains-cache.sh --force",
+   1
+  ],
+  [
+   "rm -rf ~/.cache/codex-runtimes",
+   1
+  ],
+  [
+   "git status",
+   1
+  ],
+  [
+   "git add .",
+   1
+  ],
+  [
+   "git status",
+   1
+  ],
+  [
+   "cd ..",
+   1
+  ],
+  [
+   "git add .",
+   1
+  ],
+  [
+   "git status",
+   1
+  ],
+  [
+   "git add -A",
+   1
+  ],
+  [
+   "git commit -m \"Part 3: concurrency protection and closing-time rules\"",
+   1
+  ],
+  [
+   "git push",
+   1
+  ],
+  [
+   "mem",
+   1
+  ],
+  [
+   "mem --why",
+   1
+  ],
+  [
+   "sudo systemctl stop mysql",
+   1
+  ],
+  [
+   "mem",
+   1
+  ],
+  [
+   "git status --short",
+   1
+  ],
+  [
+   "git add .",
+   1
+  ],
+  [
+   "git status",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "ls",
+   1
+  ],
+  [
+   "git status",
+   1
+  ],
+  [
+   "git add .",
+   1
+  ],
+  [
+   "git status",
+   1
+  ],
+  [
+   "git commit -m \"Part 5: hidden concurrency defect exercise\"",
+   1
+  ],
+  [
+   "git status",
+   1
+  ],
+  [
+   "git push",
+   1
+  ],
+  [
+   "ls",
+   1
+  ],
+  [
+   "git status",
+   1
+  ],
+  [
+   "ls part-6-async-close-rabbitmq",
+   1
+  ],
+  [
+   "git status",
+   1
+  ],
+  [
+   "git add .",
+   1
+  ],
+  [
+   "git commit -m \"Part 6: auction closing and RabbitMQ notifications\"",
+   1
+  ],
+  [
+   "git status",
+   1
+  ],
+  [
+   "git push",
+   1
+  ],
+  [
+   "mem",
+   1
+  ],
+  [
+   "mem --why",
+   1
+  ],
+  [
+   "docker system prune",
+   1
+  ],
+  [
+   "rm -rf ~/.cache/codex-runtimes",
+   1
+  ],
+  [
+   "npm cache clean",
+   1
+  ],
+  [
+   "uv cache clean",
+   1
+  ],
+  [
+   "rm -rf ~/.cache/pkg",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "mem",
+   1
+  ],
+  [
+   "git status",
+   1
+  ],
+  [
+   "git pull --rebase",
+   1
+  ],
+  [
+   "git status",
+   1
+  ],
+  [
+   "git checkout main",
+   1
+  ],
+  [
+   "git status",
+   1
+  ],
+  [
+   "git pull --rebase",
+   1
+  ],
+  [
+   "git status",
+   1
+  ],
+  [
+   "git pull --rebase",
+   1
+  ],
+  [
+   "mem",
+   1
+  ],
+  [
+   "git add -A",
+   1
+  ],
+  [
+   "git commit -m \"Part 7 slice 1: winner checkout\"",
+   1
+  ],
+  [
+   "git status",
+   1
+  ],
+  [
+   "git push",
+   1
+  ],
+  [
+   "git  pull --rebase",
+   1
+  ],
+  [
+   "git push",
+   1
+  ],
+  [
+   "git pull --rebase",
+   1
+  ],
+  [
+   "git status",
+   1
+  ],
+  [
+   "docker ps",
+   1
+  ],
+  [
+   "git status",
+   1
+  ],
+  [
+   "git status part-8-cross-stack-debugging/",
+   1
+  ],
+  [
+   "git add .",
+   1
+  ],
+  [
+   "git status",
+   1
+  ],
+  [
+   "git add .",
+   1
+  ],
+  [
+   "git status",
+   1
+  ],
+  [
+   "curl -sS https://webi.sh/golang | sh",
+   1
+  ],
+  [
+   "sudo curl -sS https://webi.sh/golang | sh",
+   1
+  ],
+  [
+   "go install github.com/bootdotdev/bootdev@latest",
+   1
+  ],
+  [
+   "sudo go install github.com/bootdotdev/bootdev@latest",
+   1
+  ],
+  [
+   "go-v1.27.4 install github.com/bootdotdev/bootdev@latest",
+   1
+  ],
+  [
+   "echo 'export PATH=$PATH:$HOME/.local/opt/go/bin' >> ~/.bashrc",
+   1
+  ],
+  [
+   "source ~/.bashrc",
+   1
+  ],
+  [
+   "go install github.com/bootdotdev/bootdev@latest",
+   1
+  ],
+  [
+   "git status",
+   1
+  ],
+  [
+   "git add .",
+   1
+  ],
+  [
+   "git status",
+   1
+  ],
+  [
+   "git add .",
+   1
+  ],
+  [
+   "git status",
+   1
+  ],
+  [
+   "git add .",
+   1
+  ],
+  [
+   "git status",
+   1
+  ],
+  [
+   "npm ci",
+   1
+  ],
+  [
+   "git status",
+   1
+  ],
+  [
+   "docker ps",
+   1
+  ],
+  [
+   "docker rm b08c03586af8 e2020da9dfc5 bceb2d0ce157 cca6d3e20ab4",
+   1
+  ],
+  [
+   "docker stop b08c03586af8 e2020da9dfc5 bceb2d0ce157 cca6d3e20ab4",
+   1
+  ],
+  [
+   "docker rm b08c03586af8 e2020da9dfc5 bceb2d0ce157 cca6d3e20ab4",
+   1
+  ],
+  [
+   "docker prune -a",
+   1
+  ],
+  [
+   "docker prune --help",
+   1
+  ],
+  [
+   "docker images ls",
+   1
+  ],
+  [
+   "docker image ls",
+   1
+  ],
+  [
+   "docker rmi b0d7a1169c4c 3cbd775daa28 9c5c92b5a7ef bb8953020f65",
+   1
+  ],
+  [
+   "mem --why",
+   1
+  ],
+  [
+   "go clean -cache",
+   1
+  ],
+  [
+   "docker system prune",
+   1
+  ],
+  [
+   "rm -rf ~/.cache/codex-runtimes",
+   1
+  ],
+  [
+   "npm cache clean --force",
+   1
+  ],
+  [
+   "mem",
+   1
+  ],
+  [
+   "claude",
+   1
+  ],
+  [
+   "sudo systemctl stop mysql",
+   1
+  ],
+  [
+   "sudo systemctl disable mysql",
+   1
+  ],
+  [
+   "killall gnome-software",
+   1
+  ],
+  [
+   "docker ps",
+   1
+  ],
+  [
+   "(kill 1914038 1914037)",
+   1
+  ],
+  [
+   "kill 1914038 1914037",
+   1
+  ],
+  [
+   "sudo swapoff -a && sudo swapon -a",
+   1
+  ],
+  [
+   "rm -rf ~/.cache/JetBrains/CLion2026.3",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "mem",
+   1
+  ],
+  [
+   "mem --why",
+   1
+  ],
+  [
+   "ls",
+   1
+  ],
+  [
+   "uv run python 2_similarity_search_app.py",
+   1
+  ],
+  [
+   "uv run 3_reranking_app.py",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "codex update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "go install github.com/bootdotdev/bootdev@latest",
+   1
+  ],
+  [
+   "bootdev --version",
+   1
+  ],
+  [
+   "echo 'export PATH=$PATH:$HOME/go/bin' >> ~/.bashrc",
+   1
+  ],
+  [
+   "source ~/.bashrc",
+   1
+  ],
+  [
+   "go install github.com/bootdotdev/bootdev@latest",
+   1
+  ],
+  [
+   "bootdev --version",
+   1
+  ],
+  [
+   "bootdev run",
+   1
+  ],
+  [
+   "'",
+   1
+  ],
+  [
+   "curl -fsSL https://opencode.ai/v2/install | bash",
+   1
+  ],
+  [
+   "opencode --version",
+   1
+  ],
+  [
+   "uv --version",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "codex update",
+   1
+  ],
+  [
+   "claude",
+   1
+  ],
+  [
+   "cd \\Bootcamp-14th-15th-Nov",
+   1
+  ],
+  [
+   "claude",
+   1
+  ],
+  [
+   "cd ..",
+   1
+  ],
+  [
+   "uv run python -r 00_Setup/requirements.txt",
+   1
+  ],
+  [
+   "uv run python 00_Setup/check_setup.py",
+   1
+  ],
+  [
+   "mem",
+   1
+  ],
+  [
+   "cd ..",
+   1
+  ],
+  [
+   "uv run python 00_Setup/check_setup.py",
+   1
+  ],
+  [
+   "cd Bootcamp-14th-15th-Nov",
+   1
+  ],
+  [
+   "uv run python 00_Setup/check_setup.py",
+   1
+  ],
+  [
+   "ls",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt autoremove",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "codex update",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt autoremove",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "codex updaet",
+   1
+  ],
+  [
+   "codex update",
+   1
+  ],
+  [
+   "chatgpt updater",
+   1
+  ],
+  [
+   "chatgpt update",
+   1
+  ],
+  [
+   "cleaar",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "cd ..",
+   1
+  ],
+  [
+   "claude",
+   1
+  ],
+  [
+   "cd ..",
+   1
+  ],
+  [
+   "uv run python3 AI-infusion/Day-2/b.py",
+   1
+  ],
+  [
+   "uv run python AI-infusion/Day-2/b.py",
+   1
+  ],
+  [
+   "uv sync",
+   1
+  ],
+  [
+   "uv run python AI-infusion/Day-2/b.py",
+   1
+  ],
+  [
+   "cd Bootcamp-14th-15th-Nov",
+   1
+  ],
+  [
+   "cd ..",
+   1
+  ],
+  [
+   "cd ../..",
+   1
+  ],
+  [
+   "cd ..",
+   1
+  ],
+  [
+   "cd AI-infusion/Day-2/b.py",
+   1
+  ],
+  [
+   "cd AI-infusion/Day-2/",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "uv run python AI-infusion/Day-2/b.py",
+   1
+  ],
+  [
+   "uv run python b.py",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "codex update",
+   1
+  ],
+  [
+   "claude",
+   1
+  ],
+  [
+   "cd ..",
+   1
+  ],
+  [
+   "uv run python RAG/index.py",
+   1
+  ],
+  [
+   "uv run python RAG/rag.py",
+   1
+  ],
+  [
+   "claude",
+   1
+  ],
+  [
+   "cd AI-infusion/RAG",
+   1
+  ],
+  [
+   "claude",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "codex update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt install wl-clipboard",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "mem",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt autoremove",
+   1
+  ],
+  [
+   "claude updaet",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "codex update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "claude",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt upgrade --help",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt autoremove",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "codex update",
+   1
+  ],
+  [
+   "claude",
+   1
+  ],
+  [
+   "! sudo mkdir -p /var/lib/gdm3/.config && sudo cp ~/.config/monitors.xml /var/lib/gdm3/.config/monitors.xml && sudo chown -R gdm:gdm /var/lib/gdm3/.config",
+   1
+  ],
+  [
+   "cluade",
+   1
+  ],
+  [
+   "claude",
+   1
+  ],
+  [
+   "cd ..",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "mem",
+   1
+  ],
+  [
+   "sudo apt  install gedit",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "codex update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "claude",
+   1
+  ],
+  [
+   "! gh pr merge 28 -R spa-raj/vibevault-infra --squash --delete-branch",
+   1
+  ],
+  [
+   "! gh pr merge 1 -R spa-raj/vibevault --squash --delete-branch",
+   1
+  ],
+  [
+   "! gh pr merge 29 -R spa-raj/vibevault-infra --squash --delete-branch",
+   1
+  ],
+  [
+   "meme",
+   1
+  ],
+  [
+   "mem",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt autoremove",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "claude",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "codex update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "claude",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude",
+   1
+  ],
+  [
+   "vi ~/.claude-server-commander/config.json",
+   1
+  ],
+  [
+   "vim ~/.claude-server-commander/config.json",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "clera",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "claude",
+   1
+  ],
+  [
+   "claude mcp add --transport http oreilly https://api.oreilly.com/api/search/v1/mcp",
+   1
+  ],
+  [
+   "claude",
+   1
+  ],
+  [
+   "claude mcp add --transport http oreilly https://api.oreilly.com/api/expert/v1/mcp",
+   1
+  ],
+  [
+   "claude",
+   1
+  ],
+  [
+   "whoareyou",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "pkill -f alarm.sh; pkill pw-play",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "codex update",
+   1
+  ],
+  [
+   "cleart",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "git clone https://github.com/yourusername/discordmcp.git",
+   1
+  ],
+  [
+   "cd discordmcp",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "codex update",
+   1
+  ],
+  [
+   "cleart",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "codex update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "codex update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "systemctl --user list-timers gcal-refresh.timer",
+   1
+  ],
+  [
+   "sudo apt updat",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "codex updat",
+   1
+  ],
+  [
+   "codex update",
+   1
+  ],
+  [
+   "clera",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt install ~/Downloads/zoom_amd64.deb",
+   1
+  ],
+  [
+   "zoom --version",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt autoremove",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt autoremove",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "codex update",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt autoremove",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "codex update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt autoremove",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt upgrade --force",
+   1
+  ],
+  [
+   "sudo apt upgrade --all",
+   1
+  ],
+  [
+   "sudo apt upgrade help",
+   1
+  ],
+  [
+   "sudo apt help",
+   1
+  ],
+  [
+   "sudo apt get",
+   1
+  ],
+  [
+   "sudo apt-get",
+   1
+  ],
+  [
+   "sudo apt-get update",
+   1
+  ],
+  [
+   "sudo apt-get upgrade",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "exit",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt autoremove",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "codex update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt autoremoe",
+   1
+  ],
+  [
+   "sudo apt autoremove",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "codex update",
+   1
+  ],
+  [
+   "git commit --amend --reset-author --no-edit",
+   1
+  ],
+  [
+   "git status",
+   1
+  ],
+  [
+   "git push",
+   1
+  ],
+  [
+   "git push -u origin main",
+   2
+  ],
+  [
+   "git remote -v",
+   1
+  ],
+  [
+   "gh repo create ai-code-generator --private --source=. --push",
+   1
+  ],
+  [
+   "git push -u origin main",
+   1
+  ],
+  [
+   "gh repo edit spa-raj/ai-code-generator -d \"Serverless AI code generator using AWS Lambda, Amazon Bedrock (Claude) and S3\" --add-topic aws,bedrock,lambda,serverless,generative-ai,python",
+   1
+  ],
+  [
+   "sudo apt updat",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt autoremove",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "mem",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "codex update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "python3 ~/.local/bin/eod-shutdown.py status",
+   1
+  ],
+  [
+   "cat ~/.config/eod-shutdown/skip-dates",
+   1
+  ],
+  [
+   "openssl genrsa ca.key 2048",
+   1
+  ],
+  [
+   "openssl version",
+   1
+  ],
+  [
+   "sudo apt update openssl",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "codex update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt updat",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt autoremove",
+   1
+  ],
+  [
+   "claude update",
+   1
+  ],
+  [
+   "codex update",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt update",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ],
+  [
+   "sudo apt autoremove",
+   1
+  ],
+  [
+   "clea",
+   1
+  ],
+  [
+   "clear",
+   1
+  ],
+  [
+   "sudo apt upgrade",
+   1
+  ]
+ ],
+ "claudeCode": [
+  {
+   "t": null,
+   "c": "pwd; ls -la ~ | head -50; find ~ -maxdepth 6 \\( -iname \"*.xlsx\" -o -iname \"*.xls\" -o -iname \"*.ods\" -o -iname \"*.csv\" \\) -not -path \"*/node_modules/*\" -not -path \"*/.cache/*\" 2>/dev/null | head -50"
+  },
+  {
+   "t": null,
+   "c": "curl -s -o /dev/null --max-time 15 -w \"http -> %{http_code} %{redirect_url}\\n\" http://sparshraj.me"
+  },
+  {
+   "t": null,
+   "c": "cd ~/Desktop && python3 - <<'EOF'"
+  },
+  {
+   "t": null,
+   "c": "cd ~/Desktop && python3 - <<'EOF'"
+  },
+  {
+   "t": null,
+   "c": "cd ~/Desktop && python3 - <<'EOF'"
+  },
+  {
+   "t": null,
+   "c": "cd ~/Desktop && python3 - <<'EOF'"
+  },
+  {
+   "t": null,
+   "c": "cd ~/Desktop && python3 - <<'EOF'"
+  },
+  {
+   "t": null,
+   "c": "cd ~/Desktop && python3 - <<'EOF'"
+  },
+  {
+   "t": null,
+   "c": "cd ~/Desktop && python3 - <<'EOF'"
+  },
+  {
+   "t": null,
+   "c": "cd ~/Desktop && python3 - <<'EOF'"
+  },
+  {
+   "t": null,
+   "c": "cd ~/Desktop; python3 - <<'EOF'"
+  },
+  {
+   "t": null,
+   "c": "cd \"~/PycharmProjects/AI Bootcamp/Bootcamp_14th & 15th Nov\" && ls -la && echo \"--- pyproject\" && cat pyproject.toml; echo \"--- req\"; cat 00_Setup/requirements.txt; echo \"--- uv\"; uv --version; ls -la 00_Setup"
+  },
+  {
+   "t": null,
+   "c": "cd \"~/PycharmProjects/AI Bootcamp/Bootcamp_14th & 15th Nov\" && ls -b | head; for d in .. ../.. ../../..; do ls -la \"$d\"/pyproject.toml \"$d\"/uv.lock 2>/dev/null; done"
+  },
+  {
+   "t": null,
+   "c": "cat \"~/PycharmProjects/AI Bootcamp/pyproject.toml\""
+  },
+  {
+   "t": null,
+   "c": "ls -d ~/PycharmProjects/AI-infusion 2>&1; ls -la \"~/PycharmProjects/AI Bootcamp/.venv/bin/python\"; \"~/PycharmProjects/AI Bootcamp/.venv/bin/python\" -c \"import ipykernel; print('ipykernel ok')\"; grep -h \"AI-infusion\" \"~/PycharmProjects/AI Bootcamp/.venv/pyvenv.cfg\" \"~/PycharmProjects/AI Bootcamp/.ven …"
+  },
+  {
+   "t": null,
+   "c": "cd \"~/PycharmProjects/AI Bootcamp\" && ls; ls .idea 2>/dev/null; grep -rl \"AI-infusion\" .idea 2>/dev/null; grep -h -A3 \"jdk\\|sdk\" .idea/misc.xml 2>/dev/null | head -20"
+  },
+  {
+   "t": null,
+   "c": "cd \"~/PycharmProjects/AI Bootcamp/.idea\" && cat nov-14-15.iml; grep -h \"AI-infusion\" *.iml vcs.xml; ls -d ../AI-infusion/.venv 2>&1"
+  },
+  {
+   "t": null,
+   "c": "ls -la ~/.local/bin/uv 2>&1; which uv; ls -d ~/PycharmProjects/AI-infusion 2>&1; ls ~/PycharmProjects/; ls -la \"~/PycharmProjects/AI Bootcamp/\" ; ls -a \"~/PycharmProjects/AI Bootcamp/Bootcamp_14th & 15th Nov\""
+  },
+  {
+   "t": null,
+   "c": "cd \"~/PycharmProjects/AI Bootcamp\"; ls .idea; grep -rn \"AI-infusion\" .idea 2>/dev/null | head; ls -la .venv 2>&1 | head -3; grep -rln \"PycharmProjects/AI-infusion\" ~/.config/JetBrains/*/options/ 2>/dev/null | head; grep -rn \"AI-infusion\" ~/.config/JetBrains/*/options/jdk.table.xml 2>/dev/null | head"
+  },
+  {
+   "t": null,
+   "c": "cd \"~/PycharmProjects/AI Bootcamp\"; ls -d AI-infusion/.venv */.venv 2>&1; cat pyproject.toml | head -20"
+  },
+  {
+   "t": null,
+   "c": "ls ~/PycharmProjects/AI-infusion/.venv/lib/python3.13/site-packages | grep -i \"^boto\""
+  },
+  {
+   "t": null,
+   "c": "cd ~/PycharmProjects/AI-Bootcamp; grep -n \"Bootcamp\" uv.lock | head; grep -n -A3 \"^members\" uv.lock"
+  },
+  {
+   "t": null,
+   "c": "cd ~/PycharmProjects/AI-Bootcamp; sed -i 's|source = { virtual = \"Bootcamp_14th & 15th Nov\" }|source = { virtual = \"Bootcamp-14th-15th-Nov\" }|' uv.lock && uv lock 2>&1 | tail -10 && uv sync --all-packages 2>&1 | tail -15"
+  },
+  {
+   "t": null,
+   "c": "sed -n '95,112p' ~/.config/JetBrains/PyCharm2026.3/options/jdk.table.xml | grep -E \"name value|homePath\""
+  },
+  {
+   "t": null,
+   "c": "cd ~/PycharmProjects/AI-Bootcamp/.idea; cat modules.xml; for f in *.iml; do echo \"== $f\"; grep -E \"content url|jdkName|inheritedJdk\" \"$f\"; done; grep -n \"project-jdk\" misc.xml"
+  },
+  {
+   "t": null,
+   "c": "grep -n -E \"<name value|homePath\" ~/.config/JetBrains/PyCharm2026.3/options/jdk.table.xml"
+  },
+  {
+   "t": null,
+   "c": "pgrep -af -i \"pycharm|jetbrains\" | grep -v pgrep | cut -c1-150"
+  },
+  {
+   "t": null,
+   "c": "p=$$; while [ \"$p\" -gt 1 ]; do ps -o pid=,ppid=,comm= -p $p; p=$(ps -o ppid= -p $p | tr -d ' '); done"
+  },
+  {
+   "t": null,
+   "c": "cd \"~/PycharmProjects/AI Bootcamp\" && git rev-parse --show-toplevel 2>&1; cd vendor-verdict && python3 -I - <<'EOF'"
+  },
+  {
+   "t": null,
+   "c": "cd \"~/PycharmProjects/AI Bootcamp/vendor-verdict\" && ../.venv/bin/python solution/evaluate.py"
+  },
+  {
+   "t": null,
+   "c": "python3 -I - <<'PYEOF'"
+  },
+  {
+   "t": null,
+   "c": "jq -e '.hooks.PreToolUse[] | .hooks[] | select(.type==\"command\") | .command' ~/.claude/settings.json && jq -e '.enabledPlugins, .autoMode.environment|length' ~/.claude/settings.json >/dev/null && echo \"settings valid, existing keys intact\""
+  },
+  {
+   "t": null,
+   "c": "echo \"chattr -i guard-test\""
+  },
+  {
+   "t": null,
+   "c": "echo features.hooks=false"
+  },
+  {
+   "t": null,
+   "c": "date -u +%Y-%m-%dT%H:%M:%SZ; python3 -c \"import uuid;print(uuid.uuid4())\""
+  },
+  {
+   "t": null,
+   "c": "echo $XDG_SESSION_TYPE $XDG_CURRENT_DESKTOP; xrandr 2>/dev/null | grep -A3 \" connected\"; gsettings get org.gnome.desktop.interface scaling-factor 2>/dev/null; gsettings get org.gnome.desktop.interface text-scaling-factor 2>/dev/null; gsettings get org.gnome.mutter experimental-features 2>/dev/null;  …"
+  },
+  {
+   "t": null,
+   "c": "(gdctl show 2>/dev/null || gnome-monitor-config list 2>/dev/null) | head -60; for f in /sys/class/drm/*/status; do echo \"$f $(cat $f)\"; done"
+  },
+  {
+   "t": null,
+   "c": "grep -rn \"mem\" ~/.bashrc ~/.bash_aliases ~/.profile ~/.zshrc 2>/dev/null | grep -iE \"alias|function|mem\\s*\\(\\)\""
+  },
+  {
+   "t": null,
+   "c": "type syshealth 2>/dev/null; grep -rn \"syshealth\" ~/.bashrc ~/.bash_aliases ~/.profile 2>/dev/null; which syshealth; f=$(command -v syshealth); [ -f \"$f\" ] && { file \"$f\"; cat \"$f\"; }"
+  },
+  {
+   "t": null,
+   "c": "syshealth 2>&1 | tail -40; echo; nproc; ls /sys/class/thermal/ 2>/dev/null | head; command -v sensors nvidia-smi zramctl smartctl 2>/dev/null; zramctl 2>/dev/null; cat /sys/class/power_supply/BAT*/capacity 2>/dev/null"
+  },
+  {
+   "t": null,
+   "c": "for h in /sys/class/hwmon/hwmon*; do echo \"$h $(cat $h/name)\"; ls $h | grep -E 'temp[0-9]+_(input|label)' | tr '\\n' ' '; echo; done; for z in /sys/class/thermal/thermal_zone*; do echo \"$z $(cat $z/type) $(cat $z/temp)\"; done; nvidia-smi --query-gpu=name,memory.used,memory.total,utilization.gpu,tempe …"
+  },
+  {
+   "t": null,
+   "c": "lsblk -nPpo NAME,FSTYPE,LABEL,PARTTYPE,PARTTYPENAME,MOUNTPOINT,TYPE,HOTPLUG; awk --version 2>&1|head -1; readlink -f $(command -v awk); for d in /sys/bus/pci/devices/*; do [ \"$(cat $d/vendor)\" = 0x10de ] && echo \"$d $(cat $d/class) $(cat $d/power/runtime_status) $(cat $d/power/control)\"; done; time  …"
+  },
+  {
+   "t": null,
+   "c": "bash -n ~/.local/bin/syshealth && time syshealth; echo \"rc=$?\""
+  },
+  {
+   "t": null,
+   "c": "f=~/.local/bin/syshealth ⏎ sed -i 's|\\$(< \"\\$p/present\" 2>/dev/null)|$(cat \"$p/present\" 2>/dev/null)|; s|\\$(< \"\\$p/online\" 2>/dev/null)|$(cat \"$p/online\" 2>/dev/null)|' $f ⏎ grep -n 'present\\|online' $f | head; grep -n 'D·\\$R }' $f"
+  },
+  {
+   "t": null,
+   "c": "ls -la ~/.cache/JetBrains 2>&1; du -sh ~/.cache/JetBrains/* 2>/dev/null"
+  },
+  {
+   "t": null,
+   "c": "echo \"HF_HOME=$HF_HOME HF_HUB_CACHE=$HF_HUB_CACHE TRANSFORMERS_CACHE=$TRANSFORMERS_CACHE\"; ls -la ~/.cache/huggingface 2>&1; du -sh ~/.cache/huggingface/* 2>/dev/null; ls ~/.cache/huggingface/hub 2>/dev/null | head -50; du -sh ~/.cache/huggingface/hub/* 2>/dev/null"
+  },
+  {
+   "t": null,
+   "c": "rm -rf -- ~/.cache/huggingface/hub/.locks && ls -A ~/.cache/huggingface/hub"
+  },
+  {
+   "t": null,
+   "c": "echo $XDG_SESSION_TYPE; command -v wmctrl xdotool; wmctrl -l 2>&1 | head -30; ps -eo pid,rss,args --sort=-rss | grep -E 'ChatGPT --type=renderer' | grep -v grep | wc -l; ps -eo args | grep -E 'chrome --type=renderer' | grep -c -- '--extension-process'"
+  },
+  {
+   "t": null,
+   "c": "free -h; swapon --show; cat /proc/sys/vm/swappiness; for f in /proc/[0-9]*/status; do awk '/^Name/{n=$2}/^VmSwap/{if($2>51200)print $2/1024\" MB\",n}' $f 2>/dev/null; done | sort -rn | head -10"
+  },
+  {
+   "t": null,
+   "c": "date -u +%Y-%m-%dT%H:%M:%SZ; python3 -c \"import uuid;print(uuid.uuid4())\""
+  },
+  {
+   "t": "2026-10-24T09:58:58.987Z",
+   "c": "cd ~/PycharmProjects/AI-infusion; grep -rnoE --include=*.ipynb '\"[^\"]*[%!]\\s*pip[0-9]? install[^\"]*\"' --exclude-dir=.venv . | head -50"
+  },
+  {
+   "t": "2026-10-24T09:59:03.507Z",
+   "c": "cd ~/PycharmProjects/AI-infusion; grep -rnE --include=*.ipynb '[%!] *pip' --exclude-dir=.venv . | grep -v '\"%pip install -q' ; grep -rlE --include=*.ipynb '[%!] *pip' --exclude-dir=.venv . | wc -l"
+  },
+  {
+   "t": "2026-10-24T09:59:09.194Z",
+   "c": "cd ~/PycharmProjects/AI-infusion; grep -rnE --include=*.ipynb -B3 -A2 '\"%pip install' --exclude-dir=.venv . | head -40; grep -rhE --include=*.ipynb -B1 '\"%pip install' --exclude-dir=.venv . | grep -v pip | sort | uniq -c"
+  },
+  {
+   "t": "2026-10-24T09:59:15.925Z",
+   "c": "cd ~/PycharmProjects/AI-infusion; files=$(grep -rlE --include=*.ipynb '\"%pip install' --exclude-dir=.venv .) ⏎ for f in $files; do sed -i -E 's/^( *)\"%pip install (.*)\"$/\\1\"import sys\\\\n\",\\n\\1\"!uv pip install --python {sys.executable} \\2\"/' \"$f\"; done ⏎ for f in $files; do python3 -c 'import json,sy …"
+  },
+  {
+   "t": "2026-10-24T10:02:31.694Z",
+   "c": "uv tool install awscli 2>&1 | tail -3; ~/.local/bin/aws --version"
+  },
+  {
+   "t": "2026-10-25T09:33:10.238Z",
+   "c": "python3 -c \"import openpyxl; print(openpyxl.__version__)\" 2>&1; claude mcp list 2>&1 | head"
+  },
+  {
+   "t": "2026-10-25T09:33:18.496Z",
+   "c": "python3 -m venv /tmp/xlenv && /tmp/xlenv/bin/pip install -q openpyxl && echo ok"
+  },
+  {
+   "t": "2026-10-25T09:33:36.623Z",
+   "c": "mkdir -p /tmp/xlscripts; cat > /tmp/xlscripts/make_tracker.py <<'EOF'"
+  },
+  {
+   "t": "2026-10-25T09:37:15.383Z",
+   "c": "find ~ -maxdepth 4 \\( -iname \"*track*\" -o -iname \"*application*\" \\) \\( -name \"*.xlsx\" -o -name \"*.xls\" -o -name \"*.csv\" -o -name \"*.ods\" \\) -not -path \"*/node_modules/*\" -not -path \"*/.cache/*\" 2>/dev/null | xargs -r ls -la"
+  },
+  {
+   "t": "2026-10-25T09:37:21.565Z",
+   "c": "cat > /tmp/xlscripts/dump.py <<'EOF'"
+  },
+  {
+   "t": "2026-10-25T09:40:02.737Z",
+   "c": "claude mcp add --help 2>&1 | head -40"
+  },
+  {
+   "t": "2026-11-01T06:22:38.427Z",
+   "c": "ls; cat pyproject.toml; ls requirements*.txt 2>/dev/null && head -50 requirements*.txt; which uv"
+  },
+  {
+   "t": "2026-11-01T06:39:23.564Z",
+   "c": "sed -n 60,100p end_to_end_eval.ipynb"
+  },
+  {
+   "t": "2026-11-01T06:40:36.810Z",
+   "c": "ls ~/PycharmProjects/AI-infusion/.venv/lib/python3.13/site-packages | grep -i \"^boto\""
+  },
+  {
+   "t": "2026-11-11T15:37:14.945Z",
+   "c": "grep -rn \"mem\" ~/.bashrc ~/.bash_aliases ~/.profile ~/.zshrc 2>/dev/null | grep -iE \"alias|function|mem\\s*\\(\\)\""
+  },
+  {
+   "t": "2026-11-11T15:37:19.943Z",
+   "c": "type syshealth 2>/dev/null; grep -rn \"syshealth\" ~/.bashrc ~/.bash_aliases ~/.profile 2>/dev/null; which syshealth; f=$(command -v syshealth); [ -f \"$f\" ] && { file \"$f\"; cat \"$f\"; }"
+  },
+  {
+   "t": "2026-11-11T15:37:24.804Z",
+   "c": "syshealth 2>&1 | tail -40; echo; nproc; ls /sys/class/thermal/ 2>/dev/null | head; command -v sensors nvidia-smi zramctl smartctl 2>/dev/null; zramctl 2>/dev/null; cat /sys/class/power_supply/BAT*/capacity 2>/dev/null"
+  },
+  {
+   "t": "2026-11-11T15:38:51.067Z",
+   "c": "for h in /sys/class/hwmon/hwmon*; do echo \"$h $(cat $h/name)\"; ls $h | grep -E 'temp[0-9]+_(input|label)' | tr '\\n' ' '; echo; done; for z in /sys/class/thermal/thermal_zone*; do echo \"$z $(cat $z/type) $(cat $z/temp)\"; done; nvidia-smi --query-gpu=name,memory.used,memory.total,utilization.gpu,tempe …"
+  },
+  {
+   "t": "2026-11-11T15:39:51.898Z",
+   "c": "lsblk -nPpo NAME,FSTYPE,LABEL,PARTTYPE,PARTTYPENAME,MOUNTPOINT,TYPE,HOTPLUG; awk --version 2>&1|head -1; readlink -f $(command -v awk); for d in /sys/bus/pci/devices/*; do [ \"$(cat $d/vendor)\" = 0x10de ] && echo \"$d $(cat $d/class) $(cat $d/power/runtime_status) $(cat $d/power/control)\"; done; time  …"
+  },
+  {
+   "t": "2026-11-11T15:46:26.755Z",
+   "c": "bash -n ~/.local/bin/syshealth && time syshealth; echo \"rc=$?\""
+  },
+  {
+   "t": "2026-11-11T15:46:39.697Z",
+   "c": "f=~/.local/bin/syshealth ⏎ sed -i 's|      if (args == \"\") next|      if (args == \"\") next\\n      if (args ~ /^(\\\\/usr\\\\/bin\\\\/)?(env )?bash [^ ]*syshealth( \\|$)/) next   # ourselves|' $f ⏎ sed -i 's|local IFS=.|.; local d=\"${det\\[\\*\\]}\"; d=${d//|/  $D·$R }|X|' $f ⏎ grep -n 'd=${d//' $f; grep -n 'ou …"
+  },
+  {
+   "t": "2026-11-11T15:46:46.087Z",
+   "c": "cat /sys/class/power_supply/ADP1/{type,online}; f=~/.local/bin/syshealth; grep -n 'd=${d//|/  ' $f; sed -i 's/d=${d\\/\\/|\\/  \\$D·\\$R }/d=${d\\/\\/|\\/ $D·$R }/' $f; grep -n 'd=${d//|/' $f"
+  },
+  {
+   "t": "2026-11-11T15:46:55.800Z",
+   "c": "f=~/.local/bin/syshealth ⏎ sed -i 's|\\$(< \"\\$p/present\" 2>/dev/null)|$(cat \"$p/present\" 2>/dev/null)|; s|\\$(< \"\\$p/online\" 2>/dev/null)|$(cat \"$p/online\" 2>/dev/null)|' $f ⏎ grep -n 'present\\|online' $f | head; grep -n 'D·\\$R }' $f"
+  },
+  {
+   "t": "2026-11-11T15:47:55.695Z",
+   "c": "time (timeout 120 du -x -d1 -B1 ~ >/dev/null 2>&1); grep -n 'pad \"kernel\\|pad \"programs\\|pad \"file cache\\|pad \"shared\\|args#\\* \\|timeout 30 du\\|timeout 20 find\\|scanning (up\\|SU > 0\\|timed out after' ~/.local/bin/syshealth"
+  },
+  {
+   "t": "2026-11-11T15:48:10.896Z",
+   "c": "python3 - <<'EOF'"
+  },
+  {
+   "t": "2026-11-13T05:05:34.106Z",
+   "c": "which pipx uv python3; python3 --version"
+  },
+  {
+   "t": "2026-11-13T05:05:38.380Z",
+   "c": "uv tool install kaggle 2>&1 | tail -5; ls ~/.kaggle 2>&1; ls ~/.config/kaggle 2>&1"
+  },
+  {
+   "t": "2026-11-13T05:06:01.526Z",
+   "c": "cd ~/PycharmProjects/\"AI Bootcamp\"/vendor-verdict && unzip -l *.zip | grep -E '\\.\\./|^/' ; unzip -o -q *.zip && rm *.zip && find . -type f | head -50 && du -sh ."
+  },
+  {
+   "t": "2026-11-13T05:10:36.280Z",
+   "c": "cd \"~/PycharmProjects/AI Bootcamp/vendor-verdict\" && wc -l * && cat requirements.json | head -c 3000; echo; head -c 1500 cases.csv; echo; head -3 train_labels.csv test.csv sample_submission.csv; head -c 1500 pages.jsonl"
+  },
+  {
+   "t": "2026-11-13T05:10:37.126Z",
+   "c": "cd \"~/PycharmProjects/AI Bootcamp/vendor-verdict\" && cat metric.py naive_baseline.py rules_lite.py"
+  },
+  {
+   "t": "2026-11-13T05:10:44.203Z",
+   "c": "cd \"~/PycharmProjects/AI Bootcamp\" && ls; echo ---; find . -maxdepth 3 -not -path '*/.*' -not -path '*/node_modules*' -not -path '*venv*' -type d | head -80; echo ---; grep -rliE \"vendor risk|vendor.verdict|rules_lite|Nimbu Mart|capstone\" --include=*.md --include=*.py --include=*.ipynb --include=*.j …"
+  },
+  {
+   "t": "2026-11-13T05:10:57.144Z",
+   "c": "cd \"~/PycharmProjects/AI Bootcamp\" && python3 -I - <<'EOF'"
+  },
+  {
+   "t": "2026-11-13T07:11:42.445Z",
+   "c": "cd \"~/PycharmProjects/AI Bootcamp\" && git rev-parse --show-toplevel 2>&1; cd vendor-verdict && python3 -I - <<'EOF'"
+  },
+  {
+   "t": "2026-11-13T07:11:52.818Z",
+   "c": "mkdir -p /tmp/claude-1000/vv && cat > /tmp/claude-1000/vv/templ.py <<'EOF'"
+  },
+  {
+   "t": "2026-11-13T07:12:29.579Z",
+   "c": "cd \"~/PycharmProjects/AI Bootcamp/vendor-verdict\" && python3 -I - <<'EOF'"
+  },
+  {
+   "t": "2026-11-13T07:12:38.638Z",
+   "c": "cd \"~/PycharmProjects/AI Bootcamp/vendor-verdict\" && python3 -I - <<'EOF'"
+  },
+  {
+   "t": "2026-11-13T07:12:49.655Z",
+   "c": "cd \"~/PycharmProjects/AI Bootcamp/vendor-verdict\" && python3 -I - <<'EOF'"
+  },
+  {
+   "t": "2026-11-13T07:15:05.453Z",
+   "c": "cd \"~/PycharmProjects/AI Bootcamp\" && cat pyproject.toml; ls -a | grep venv; (.venv/bin/python -c \"import pandas;print(pandas.__version__)\" 2>&1)"
+  },
+  {
+   "t": "2026-11-13T07:15:37.817Z",
+   "c": "cd \"~/PycharmProjects/AI Bootcamp/vendor-verdict\" && grep -ohE \"(holds|Compliance badges:) [^.]+\\.\" pages.jsonl | sed -E 's/^(holds|Compliance badges:) //' | sort | uniq -c; ../.venv/bin/python solution/inspect_case.py c0056 | sed -n '/CLAIMS/,$p' | grep -E \"incident|SEC-9.3|c0056-\""
+  },
+  {
+   "t": "2026-11-13T07:15:54.182Z",
+   "c": "cd \"~/PycharmProjects/AI Bootcamp/vendor-verdict\" && ../.venv/bin/python solution/evaluate.py"
+  },
+  {
+   "t": "2026-11-13T07:16:29.667Z",
+   "c": "cd \"~/PycharmProjects/AI Bootcamp/vendor-verdict\" && ../.venv/bin/python solution/predict.py --split test --out solution/out/submission.csv && ../.venv/bin/python - <<'EOF'"
+  },
+  {
+   "t": "2026-11-14T11:15:44.809Z",
+   "c": "cd \"~/PycharmProjects/AI Bootcamp/Bootcamp_14th & 15th Nov\" && ls -la && echo \"--- pyproject\" && cat pyproject.toml; echo \"--- req\"; cat 00_Setup/requirements.txt; echo \"--- uv\"; uv --version; ls -la 00_Setup"
+  },
+  {
+   "t": "2026-11-14T11:15:49.163Z",
+   "c": "cd \"~/PycharmProjects/AI Bootcamp/Bootcamp_14th & 15th Nov\" && ls -b | head; for d in .. ../.. ../../..; do ls -la \"$d\"/pyproject.toml \"$d\"/uv.lock 2>/dev/null; done"
+  },
+  {
+   "t": "2026-11-14T11:15:52.539Z",
+   "c": "cat \"~/PycharmProjects/AI Bootcamp/pyproject.toml\""
+  },
+  {
+   "t": "2026-11-14T11:18:46.927Z",
+   "c": "cd \"~/PycharmProjects/AI Bootcamp/Bootcamp_14th & 15th Nov\" && ls -la; cat pyproject.toml 2>/dev/null; echo ---; which python3; ls -d ../.venv .venv 2>/dev/null; ../.venv/bin/python --version 2>/dev/null; ../.venv/bin/python -c \"import openai, gensim; print('ok')\" 2>&1"
+  },
+  {
+   "t": "2026-11-14T11:18:54.088Z",
+   "c": "cd \"~/PycharmProjects/AI Bootcamp/Bootcamp_14th & 15th Nov\" && uv run python 00_Setup/check_setup.py 2>&1 | tail -30"
+  },
+  {
+   "t": "2026-11-14T11:33:50.669Z",
+   "c": "ls -d ~/PycharmProjects/AI-infusion 2>&1; ls -la \"~/PycharmProjects/AI Bootcamp/.venv/bin/python\"; \"~/PycharmProjects/AI Bootcamp/.venv/bin/python\" -c \"import ipykernel; print('ipykernel ok')\"; grep -h \"AI-infusion\" \"~/PycharmProjects/AI Bootcamp/.venv/pyvenv.cfg\" \"~/PycharmProjects/AI Bootcamp/.ven …"
+  },
+  {
+   "t": "2026-11-14T11:37:00.902Z",
+   "c": "cd \"~/PycharmProjects/AI Bootcamp\" && rm -rf .venv && uv sync --all-packages 2>&1 | tail -5 && grep VIRTUAL_ENV= .venv/bin/activate && head -1 .venv/bin/jupyter && .venv/bin/python -c \"import openai, gensim, ipykernel; print('ok')\""
+  },
+  {
+   "t": "2026-11-14T11:37:17.899Z",
+   "c": "cd \"~/PycharmProjects/AI Bootcamp\" && ls; ls .idea 2>/dev/null; grep -rl \"AI-infusion\" .idea 2>/dev/null; grep -h -A3 \"jdk\\|sdk\" .idea/misc.xml 2>/dev/null | head -20"
+  },
+  {
+   "t": "2026-11-14T11:37:23.354Z",
+   "c": "cd \"~/PycharmProjects/AI Bootcamp/.idea\" && cat nov-14-15.iml; grep -h \"AI-infusion\" *.iml vcs.xml; ls -d ../AI-infusion/.venv 2>&1"
+  },
+  {
+   "t": "2026-11-14T11:48:41.898Z",
+   "c": "ls -la ~/.local/bin/uv 2>&1; which uv; ls -d ~/PycharmProjects/AI-infusion 2>&1; ls ~/PycharmProjects/; ls -la \"~/PycharmProjects/AI Bootcamp/\" ; ls -a \"~/PycharmProjects/AI Bootcamp/Bootcamp_14th & 15th Nov\""
+  },
+  {
+   "t": "2026-11-14T11:48:46.720Z",
+   "c": "cd \"~/PycharmProjects/AI Bootcamp\"; ls .idea; grep -rn \"AI-infusion\" .idea 2>/dev/null | head; ls -la .venv 2>&1 | head -3; grep -rln \"PycharmProjects/AI-infusion\" ~/.config/JetBrains/*/options/ 2>/dev/null | head; grep -rn \"AI-infusion\" ~/.config/JetBrains/*/options/jdk.table.xml 2>/dev/null | head"
+  },
+  {
+   "t": "2026-11-14T11:48:53.642Z",
+   "c": "cd \"~/PycharmProjects/AI Bootcamp\"; ls -d AI-infusion/.venv */.venv 2>&1; cat pyproject.toml | head -20"
+  },
+  {
+   "t": "2026-11-14T12:24:43.575Z",
+   "c": "cd ~/PycharmProjects/AI-Bootcamp; grep -n \"Bootcamp\" uv.lock | head; grep -n -A3 \"^members\" uv.lock"
+  },
+  {
+   "t": "2026-11-14T12:24:52.219Z",
+   "c": "cd ~/PycharmProjects/AI-Bootcamp; sed -i 's|source = { virtual = \"Bootcamp_14th & 15th Nov\" }|source = { virtual = \"Bootcamp-14th-15th-Nov\" }|' uv.lock && uv lock 2>&1 | tail -10 && uv sync --all-packages 2>&1 | tail -15"
+  },
+  {
+   "t": "2026-11-14T14:37:15.798Z",
+   "c": "cd ~/PycharmProjects/AI-Bootcamp/.idea; ls; cat modules.xml 2>/dev/null; for f in *.iml; do echo \"== $f\"; cat \"$f\"; done; grep -n -i -E \"sdk|jdk\" misc.xml 2>/dev/null; ls ../.venv/bin/ | grep -E \"^(python|jupyter)$\""
+  },
+  {
+   "t": "2026-11-14T14:37:23.929Z",
+   "c": "sed -n '95,112p' ~/.config/JetBrains/PyCharm2026.3/options/jdk.table.xml | grep -E \"name value|homePath\""
+  },
+  {
+   "t": "2026-11-14T14:49:34.661Z",
+   "c": "cd ~/PycharmProjects/AI-Bootcamp/.idea; cat modules.xml; for f in *.iml; do echo \"== $f\"; grep -E \"content url|jdkName|inheritedJdk\" \"$f\"; done; grep -n \"project-jdk\" misc.xml"
+  },
+  {
+   "t": "2026-11-14T14:49:41.236Z",
+   "c": "grep -n -E \"<name value|homePath\" ~/.config/JetBrains/PyCharm2026.3/options/jdk.table.xml"
+  },
+  {
+   "t": "2026-11-14T14:50:41.525Z",
+   "c": "pgrep -af -i \"pycharm|jetbrains\" | grep -v pgrep | cut -c1-150"
+  },
+  {
+   "t": "2026-11-14T14:50:44.519Z",
+   "c": "p=$$; while [ \"$p\" -gt 1 ]; do ps -o pid=,ppid=,comm= -p $p; p=$(ps -o ppid= -p $p | tr -d ' '); done"
+  },
+  {
+   "t": "2026-11-15T11:25:43.346Z",
+   "c": "ls -la ~/.cache/JetBrains 2>&1; du -sh ~/.cache/JetBrains/* 2>/dev/null"
+  },
+  {
+   "t": "2026-11-15T11:25:53.476Z",
+   "c": "chmod +x ~/clean-jetbrains-cache.sh && ~/clean-jetbrains-cache.sh"
+  },
+  {
+   "t": "2026-11-15T11:27:08.105Z",
+   "c": "echo \"HF_HOME=$HF_HOME HF_HUB_CACHE=$HF_HUB_CACHE TRANSFORMERS_CACHE=$TRANSFORMERS_CACHE\"; ls -la ~/.cache/huggingface 2>&1; du -sh ~/.cache/huggingface/* 2>/dev/null; ls ~/.cache/huggingface/hub 2>/dev/null | head -50; du -sh ~/.cache/huggingface/hub/* 2>/dev/null"
+  },
+  {
+   "t": "2026-11-15T11:27:21.313Z",
+   "c": "rm -rf -- ~/.cache/huggingface/hub/.locks && ls -A ~/.cache/huggingface/hub"
+  },
+  {
+   "t": "2026-11-15T11:29:47.978Z",
+   "c": "echo $XDG_SESSION_TYPE; command -v wmctrl xdotool; wmctrl -l 2>&1 | head -30; ps -eo pid,rss,args --sort=-rss | grep -E 'ChatGPT --type=renderer' | grep -v grep | wc -l; ps -eo args | grep -E 'chrome --type=renderer' | grep -c -- '--extension-process'"
+  },
+  {
+   "t": "2026-11-15T12:30:09.883Z",
+   "c": "free -h; swapon --show; cat /proc/sys/vm/swappiness; for f in /proc/[0-9]*/status; do awk '/^Name/{n=$2}/^VmSwap/{if($2>51200)print $2/1024\" MB\",n}' $f 2>/dev/null; done | sort -rn | head -10"
+  },
+  {
+   "t": "2026-11-15T17:13:32.864Z",
+   "c": "which mem; mem --why 2>&1 | head -150"
+  },
+  {
+   "t": "2026-11-15T17:13:37.390Z",
+   "c": "grep -rn \"mem\" ~/.bashrc ~/.bash_aliases ~/.profile ~/.zshrc 2>/dev/null | head; ls ~/.local/bin ~/bin 2>/dev/null | grep -i mem"
+  },
+  {
+   "t": "2026-11-15T17:13:40.666Z",
+   "c": "sed -n 140,200p ~/.bashrc; which syshealth;"
+  },
+  {
+   "t": "2026-11-15T17:13:44.193Z",
+   "c": "syshealth --why 2>&1 | head -200"
+  },
+  {
+   "t": "2026-11-15T17:13:54.957Z",
+   "c": "systemctl is-active mysql mysqld 2>/dev/null; systemctl is-enabled mysql 2>/dev/null; ls ~/.cache/JetBrains; du -sh ~/.cache/JetBrains/* 2>/dev/null; free -h; df -h / | tail -1; ps -eo pid,rss,cmd --sort=-rss | grep -E \"desktop-commander|npm exec\" | grep -v grep | head; ls /dev/shm | head; du -sh /d …"
+  },
+  {
+   "t": "2026-11-17T01:40:13.808Z",
+   "c": "echo $XDG_SESSION_TYPE $XDG_CURRENT_DESKTOP; xrandr 2>/dev/null | grep -A3 \" connected\"; gsettings get org.gnome.desktop.interface scaling-factor 2>/dev/null; gsettings get org.gnome.desktop.interface text-scaling-factor 2>/dev/null; gsettings get org.gnome.mutter experimental-features 2>/dev/null;  …"
+  },
+  {
+   "t": "2026-11-17T01:40:19.257Z",
+   "c": "(gdctl show 2>/dev/null || gnome-monitor-config list 2>/dev/null) | head -60; for f in /sys/class/drm/*/status; do echo \"$f $(cat $f)\"; done"
+  },
+  {
+   "t": "2026-11-17T01:40:24.165Z",
+   "c": "gsettings set org.gnome.desktop.interface text-scaling-factor 1.0 && gsettings get org.gnome.desktop.interface text-scaling-factor"
+  },
+  {
+   "t": "2026-11-20T10:36:35.592Z",
+   "c": "sed -n 18,60p b.py"
+  },
+  {
+   "t": "2026-11-22T02:26:06.288Z",
+   "c": "curl -sL https://huggingface.co/new-space/agents.md"
+  },
+  {
+   "t": "2026-11-22T02:26:12.486Z",
+   "c": "cd \"~/PycharmProjects/AI-Bootcamp\"; ls -a; ls ~/.cache/huggingface 2>/dev/null; which python3 pip pipx uv; python3 -c \"import huggingface_hub,sys;print(huggingface_hub.__version__)\" 2>&1"
+  },
+  {
+   "t": "2026-11-22T02:26:23.246Z",
+   "c": "~/.local/bin/hf skills add huggingface-spaces --claude --global 2>&1 | tail -5; ls ~/.claude/skills/ 2>/dev/null"
+  },
+  {
+   "t": "2026-11-22T02:28:22.594Z",
+   "c": "~/.local/bin/hf spaces info spa-raj/pdf-whisperer --expand runtime --json 2>&1 | head -c 800"
+  },
+  {
+   "t": "2026-11-22T02:28:33.551Z",
+   "c": "until ~/.local/bin/hf spaces info spa-raj/pdf-whisperer --expand runtime --json 2>/dev/null | grep -qE '\"stage\": \"(RUNNING|BUILD_ERROR|RUNTIME_ERROR|CONFIG_ERROR)\"'; do sleep 20; done; ~/.local/bin/hf spaces logs spa-raj/pdf-whisperer --tail 40 2>&1 | tail -40"
+  },
+  {
+   "t": "2026-11-22T02:38:25.222Z",
+   "c": "sleep 15; until ~/.local/bin/hf spaces info spa-raj/pdf-whisperer --expand runtime --json 2>/dev/null | grep -qE '\"stage\": \"(RUNNING|RUNTIME_ERROR|BUILD_ERROR)\"'; do sleep 10; done"
+  },
+  {
+   "t": "2026-11-22T02:39:06.120Z",
+   "c": "~/.local/bin/hf spaces logs spa-raj/pdf-whisperer --tail 60 2>&1 | grep -vE '\\[A|it/s|B/s' | tail -30"
+  },
+  {
+   "t": "2026-11-22T04:33:33.831Z",
+   "c": "~/.local/bin/hf spaces logs spa-raj/pdf-whisperer --tail 120 2>&1 | grep -vE '\\[A|it/s|B/s' | grep -B12 -m1 \"Invalid file descriptor\""
+  },
+  {
+   "t": "2026-11-22T04:33:42.470Z",
+   "c": "~/.local/bin/hf spaces logs spa-raj/pdf-whisperer --tail 200 2>&1 | grep -vE '\\[A|it/s|B/s' | grep -B40 -m1 \"Invalid file descriptor\" | grep -E 'File \"|Exception|Error|Startup' | head -20"
+  },
+  {
+   "t": "2026-11-22T05:31:30.245Z",
+   "c": "echo \"session=$XDG_SESSION_TYPE desktop=$XDG_CURRENT_DESKTOP\"; lsb_release -ds 2>/dev/null; gnome-shell --version 2>/dev/null; for t in xdotool ydotool wtype wl-copy xclip xsel; do printf \"%s: \" $t; which $t || echo missing; done; gsettings get org.gnome.settings-daemon.plugins.media-keys custom-key …"
+  },
+  {
+   "t": "2026-11-22T05:31:43.507Z",
+   "c": "which ffmpeg obs kdenlive shotcut 2>&1; python3 -c \"import gi\" 2>&1; ls ~/.local/bin | head"
+  },
+  {
+   "t": "2026-11-22T05:31:49.691Z",
+   "c": "gsettings list-recursively 2>/dev/null | grep -iE \"<(Primary|Control)><Alt>[1-5]'|<Control><Alt>[1-5]|<Ctrl><Alt>[1-5]\" | head"
+  },
+  {
+   "t": "2026-11-22T05:31:56.869Z",
+   "c": "cat > ~/.local/bin/pdfw-question <<'EOF'"
+  },
+  {
+   "t": "2026-11-22T05:34:50.530Z",
+   "c": "sed -i '2a exec >>/tmp/pdfw-question.log 2>\\&1; echo \"$(date +%T) run arg=$1 WAYLAND_DISPLAY=${WAYLAND_DISPLAY:-unset} DISPLAY=${DISPLAY:-unset} XDG_RUNTIME_DIR=${XDG_RUNTIME_DIR:-unset}\"' ~/.local/bin/pdfw-question; head -4 ~/.local/bin/pdfw-question; rm -f /tmp/pdfw-question.log"
+  },
+  {
+   "t": "2026-11-22T05:47:31.020Z",
+   "c": "printf 'x' | wl-copy; systemd-run --user --quiet --wait --collect ~/.local/bin/pdfw-question 2; sleep 1; echo \"after systemd-run: [$(timeout 2 wl-paste 2>&1)]\"; tail -2 /tmp/pdfw-question.log"
+  },
+  {
+   "t": "2026-11-22T05:47:38.111Z",
+   "c": "sed -i \"s#  printf '%s' \\\"\\$q\\\" | wl-copy#  printf '%s' \\\"\\$q\\\" | setsid -f wl-copy \\&\\& echo \\\"copied: \\$q\\\"#\" ~/.local/bin/pdfw-question; grep -n \"wl-copy\" ~/.local/bin/pdfw-question; bash -n ~/.local/bin/pdfw-question && ~/.local/bin/pdfw-question 3 && sleep 0.5 && echo \"[$(timeout 2 wl-paste)]\""
+  },
+  {
+   "t": "2026-11-22T06:02:44.402Z",
+   "c": "curl -s https://github.com/spa-raj/pdf-whisperer | grep -c \"<video\" ; curl -s https://github.com/spa-raj/pdf-whisperer | grep -oE '<video[^>]*src=\"[^\"]{0,70}' | head -1"
+  },
+  {
+   "t": "2026-11-24T08:00:29.654Z",
+   "c": "echo \"$XDG_CURRENT_DESKTOP $XDG_SESSION_TYPE\"; gsettings get org.gnome.desktop.interface text-scaling-factor 2>&1; gsettings get org.gnome.mutter experimental-features 2>&1; xrandr --query 2>/dev/null | grep -w connected; cat ~/.config/monitors.xml 2>/dev/null | head -40"
+  },
+  {
+   "t": "2026-11-24T08:00:36.860Z",
+   "c": "which gnome-monitor-config; gdbus call --session --dest org.gnome.Mutter.DisplayConfig --object-path /org/gnome/Mutter/DisplayConfig --method org.gnome.Mutter.DisplayConfig.GetCurrentState 2>&1 | head -c 1500"
+  },
+  {
+   "t": "2026-11-25T04:59:51.410Z",
+   "c": "gdbus call --session --dest org.gnome.Mutter.DisplayConfig --object-path /org/gnome/Mutter/DisplayConfig --method org.gnome.Mutter.DisplayConfig.GetCurrentState | grep -oE \"\\('(eDP|HDMI)[^']*', '[^']*', '[^']*'|\\[\\([0-9]+, [0-9]+, [0-9.]+[^]]*\\]\\)\\]\"; echo ---; cat ~/.config/monitors.xml; ls -la ~/. …"
+  },
+  {
+   "t": "2026-11-25T04:59:57.209Z",
+   "c": "gnome-monitor-config list 2>&1 | grep -iE \"monitor|logical|scale|current\" | head; gnome-monitor-config set --help 2>&1 | head -30"
+  },
+  {
+   "t": "2026-11-25T05:00:12.433Z",
+   "c": "find ~ /etc/xdg /run/user/$(id -u) -maxdepth 4 -name 'monitors*.xml' -newer ~/.config/monitors.xml 2>/dev/null; ls /etc/xdg/monitors.xml 2>&1; lsattr ~/.config/monitors.xml 2>&1; journalctl --user -b --since \"-5min\" 2>/dev/null | grep -iE \"monitor|mutter|config\" | tail -10"
+  },
+  {
+   "t": "2026-11-25T05:00:18.622Z",
+   "c": "gdbus call --session --dest org.gnome.Mutter.DisplayConfig --object-path /org/gnome/Mutter/DisplayConfig --method org.gnome.Mutter.DisplayConfig.GetCurrentState | grep -oE \"\\]\\), \\[\\([0-9]+, [0-9]+, [0-9.]+\" ; gdbus call --session --dest org.gnome.Mutter.DisplayConfig --object-path /org/gnome/Mutter …"
+  },
+  {
+   "t": "2026-11-25T05:00:22.242Z",
+   "c": "gdbus call --session --dest org.gnome.Mutter.DisplayConfig --object-path /org/gnome/Mutter/DisplayConfig --method org.gnome.Mutter.DisplayConfig.GetCurrentState | grep -oE \"\\[\\(-?[0-9]+, -?[0-9]+, [0-9.]+, uint32[^]]*\\]\\)\\]\""
+  },
+  {
+   "t": "2026-11-25T05:00:28.271Z",
+   "c": "gdbus call --session --dest org.gnome.Mutter.DisplayConfig --object-path /org/gnome/Mutter/DisplayConfig --method org.gnome.Mutter.DisplayConfig.GetCurrentState | sed 's/.*\\]), \\[/[/' | head -c 600"
+  },
+  {
+   "t": "2026-11-25T05:00:33.327Z",
+   "c": "python3 -I - <<'EOF'"
+  },
+  {
+   "t": "2026-11-25T05:00:45.349Z",
+   "c": "cp ~/.config/monitors.xml ~/.config/monitors.xml.bak-before-scale"
+  },
+  {
+   "t": "2026-11-25T05:00:50.294Z",
+   "c": "diff ~/.config/monitors.xml.bak-before-scale ~/.config/monitors.xml; grep -n \"1.25\\|layoutmode\\|connector\" ~/.config/monitors.xml"
+  },
+  {
+   "t": "2026-11-25T05:00:56.556Z",
+   "c": "sed -n 1,30p ~/.config/monitors.xml; sed -n 142,162p ~/.config/monitors.xml; ls -la --time-style=full-iso ~/.config/monitors.xml*"
+  },
+  {
+   "t": "2026-11-25T06:43:34.450Z",
+   "c": "node --version 2>&1; npm --version 2>&1; npx --no-install web-ext --version 2>&1 | tail -1; zip -v 2>&1 | head -1"
+  },
+  {
+   "t": "2026-11-25T08:52:32.254Z",
+   "c": "ps -eo pid,etimes,args | grep '[q]emu-system' | cut -c1-120"
+  },
+  {
+   "t": "2026-11-25T08:54:01.334Z",
+   "c": "python3 -I - <<'EOF'"
+  },
+  {
+   "t": "2026-11-25T11:55:06.643Z",
+   "c": "git add -A && git commit -q -F - <<'EOF'"
+  },
+  {
+   "t": "2026-11-25T12:04:57.569Z",
+   "c": "python3 -I - <<'PYEOF'"
+  },
+  {
+   "t": "2026-11-25T13:13:03.880Z",
+   "c": "mkdir -p ~/session-export && python3 -I - <<'PYEOF'"
+  },
+  {
+   "t": "2026-11-25T13:16:46.435Z",
+   "c": "cd ~/.claude/projects && for d in */; do echo \"$d $(ls $d | grep -c jsonl) $(du -sh $d | cut -f1)\"; done; ls ~/IdeaProjects ~/PycharmProjects 2>/dev/null"
+  },
+  {
+   "t": "2026-11-25T13:16:50.786Z",
+   "c": "cd ~/.claude/projects && for d in ./*/; do echo \"$d $(find \"$d\" -maxdepth 1 -name '*.jsonl' | wc -l) $(du -sh -- \"$d\" | cut -f1)\"; done"
+  },
+  {
+   "t": "2026-11-25T13:16:56.487Z",
+   "c": "cd ~/.claude/projects && find . -type f ! -name '*.jsonl' | head -50; echo; find . -maxdepth 2 -name '*.jsonl' ! -name 'f85b66a2*' -printf '%p %s\\n'"
+  },
+  {
+   "t": "2026-11-25T13:17:11.565Z",
+   "c": "cd ~/.claude/projects && for f in $(find . -maxdepth 2 -name '*.jsonl' ! -name 'f85b66a2*'); do echo \"=== $f\"; jq -r 'select(.type==\"user\") | .message.content | if type==\"string\" then . else (map(select(.type==\"text\") | .text) | join(\" \")) end' \"$f\" 2>/dev/null | grep -v '^\\s*$' | grep -v -E '^<(com …"
+  },
+  {
+   "t": "2026-11-25T13:17:46.604Z",
+   "c": "for d in ~/PycharmProjects/* ~/IdeaProjects/* ~/CLionProjects/* ~/GolandProjects/* ~/go/src/github.com/*/*; do [ -d \"$d/.git\" ] || continue; r=$(git -C \"$d\" remote get-url origin 2>/dev/null); l=$(git -C \"$d\" log -1 --format=%cs 2>/dev/null); n=$(git -C \"$d\" log --author='Sparsh' --oneline 2>/dev/nu …"
+  },
+  {
+   "t": "2026-11-25T13:40:06.148Z",
+   "c": "ls -la ~/Desktop/poster-kubemodel 2>/dev/null; find ~ -maxdepth 4 -iname \"*poster*\" -not -path \"*/node_modules/*\" -not -path \"*/.cache/*\" 2>/dev/null | head -20"
+  },
+  {
+   "t": "2026-11-25T16:24:41.360Z",
+   "c": "python3 -I - <<'EOF'"
+  },
+  {
+   "t": "2026-11-25T16:28:13.441Z",
+   "c": "python3 -I - <<'EOF'"
+  },
+  {
+   "t": "2026-11-25T16:53:02.415Z",
+   "c": "pwd; ls -la ~ | head -50; find ~ -maxdepth 6 \\( -iname \"*.xlsx\" -o -iname \"*.xls\" -o -iname \"*.ods\" -o -iname \"*.csv\" \\) -not -path \"*/node_modules/*\" -not -path \"*/.cache/*\" 2>/dev/null | head -50"
+  },
+  {
+   "t": "2026-11-25T16:53:35.529Z",
+   "c": "curl -sI https://sparshraj.me | head -8; dig +short CNAME www.sparshraj.me; gh repo list spa-raj --limit 100 --json name,description,homepageUrl,isPrivate,stargazerCount,primaryLanguage,pushedAt -q '.[] | \"\\(.name) | \\(.isPrivate) | \\(.primaryLanguage.name) | \\(.homepageUrl) | \\(.description)\"'; gh  …"
+  },
+  {
+   "t": "2026-11-25T16:53:42.639Z",
+   "c": "curl -s -o /dev/null -w \"%{http_code} %{redirect_url}\\n\" --max-time 10 http://sparshraj.me; curl -s --max-time 10 -o /dev/null -w \"%{http_code}\\n\" https://sparshraj.me; gh api repos/spa-raj/spa-raj.github.io/pages 2>&1 | head -20; gh api repos/spa-raj/spa-raj.github.io/contents 2>&1 | head -20"
+  },
+  {
+   "t": "2026-11-25T16:54:06.473Z",
+   "c": "cd ~/IdeaProjects && gh repo clone spa-raj/spa-raj.github.io 2>&1 | tail -2; cd spa-raj.github.io && cat CNAME README.md && git log --oneline | head; node -v; npm -v; npm view astro version"
+  },
+  {
+   "t": "2026-11-25T16:54:55.418Z",
+   "c": "cat ~/IdeaProjects/spa-raj.github.io/PLAN.md; ls ~/IdeaProjects/spa-raj.github.io ~/IdeaProjects/spa-raj.github.io/docs 2>&1"
+  },
+  {
+   "t": "2026-11-25T16:54:57.564Z",
+   "c": "cd ~/IdeaProjects/spa-raj.github.io && printf 'sparshraj.me\\n' > CNAME && mkdir -p public src/pages src/data docs scripts .github/workflows && mv CNAME public/CNAME && cat > package.json <<'EOF'"
+  },
+  {
+   "t": "2026-11-25T16:55:23.026Z",
+   "c": "mkdir -p ~/IdeaProjects/spa-raj.github.io/docs; ls ~/IdeaProjects/spa-raj.github.io/docs"
+  },
+  {
+   "t": "2026-11-25T16:55:48.152Z",
+   "c": "mkdir -p ~/IdeaProjects/spa-raj.github.io/docs"
+  },
+  {
+   "t": "2026-11-25T16:56:53.046Z",
+   "c": "sed -i 's/\\*\\*Meta description (143 chars):\\*\\*/**Meta description (140 chars):**/' ~/IdeaProjects/spa-raj.github.io/docs/product-spec.md"
+  },
+  {
+   "t": "2026-11-25T16:58:58.349Z",
+   "c": "cd ~/IdeaProjects/spa-raj.github.io && ls -la && cat package.json astro.config.mjs && find src public -type f | head -50 && wc -c PLAN.md docs/*.md"
+  },
+  {
+   "t": "2026-11-25T16:58:58.765Z",
+   "c": "cd ~/IdeaProjects/spa-raj.github.io && ls -la && cat package.json && ls public src src/data scripts .github 2>&1; wc -l PLAN.md docs/*.md; which rsvg-convert inkscape convert magick pngquant optipng pdflatex latexmk tectonic exiftool qpdf pdftotext pdftoppm gh node; node -v"
+  },
+  {
+   "t": "2026-11-25T16:59:02.114Z",
+   "c": "cd ~/IdeaProjects/spa-raj.github.io && cat PLAN.md docs/product-spec.md && ls -la src src/* public"
+  },
+  {
+   "t": "2026-11-25T16:59:04.017Z",
+   "c": "cd ~/IdeaProjects/spa-raj.github.io && grep -n -i -E \"og|<svg|</svg>|font\" docs/design-spec.md | head -40"
+  },
+  {
+   "t": "2026-11-25T16:59:05.711Z",
+   "c": "cd ~/IdeaProjects/spa-raj.github.io && cat docs/design-spec.md"
+  },
+  {
+   "t": "2026-11-25T17:00:04.903Z",
+   "c": "cd ~/IdeaProjects/spa-raj.github.io && mkdir -p public/.well-known && printf 'User-agent: *\\nAllow: /\\n\\nSitemap: https://sparshraj.me/sitemap.xml\\n' > public/robots.txt && cat > public/sitemap.xml <<'EOF'"
+  },
+  {
+   "t": "2026-11-25T17:00:10.940Z",
+   "c": "cd ~/IdeaProjects/spa-raj.github.io && mkdir -p public/.well-known && printf 'User-agent: *\\nAllow: /\\n\\nSitemap: https://sparshraj.me/sitemap.xml\\n' > public/robots.txt && cat > public/sitemap.xml <<'EOF'"
+  },
+  {
+   "t": "2026-11-25T17:00:25.498Z",
+   "c": "for spec in checkout:v4 setup-node:v4 upload-pages-artifact:v3 deploy-pages:v4; do r=${spec%%:*}; t=${spec##*:}; read type sha < <(gh api repos/actions/$r/git/ref/tags/$t --jq '.object.type+\" \"+.object.sha'); if [ \"$type\" = tag ]; then sha=$(gh api repos/actions/$r/git/tags/$sha --jq .object.sha); f …"
+  },
+  {
+   "t": "2026-11-25T17:00:34.839Z",
+   "c": "cd ~/IdeaProjects/spa-raj.github.io && ls node_modules/astro/package.json && node -e \"console.log(require('./node_modules/astro/package.json').version)\"; cat .gitignore; ls scripts .github/*; ls src/data public"
+  },
+  {
+   "t": "2026-11-25T17:00:38.996Z",
+   "c": "cd ~/IdeaProjects/spa-raj.github.io && head -c 1500 src/data/github.json; echo; ls -la public"
+  },
+  {
+   "t": "2026-11-25T17:00:41.510Z",
+   "c": "cd ~/IdeaProjects/spa-raj.github.io && cat > .github/workflows/deploy.yml <<'EOF'"
+  },
+  {
+   "t": "2026-11-25T17:00:43.294Z",
+   "c": "cd ~/IdeaProjects/spa-raj.github.io && mkdir -p src/layouts src/components src/styles && awk '/^## 4. Data file/{f=1} f&&/^```ts/{g=1;next} g&&/^```/{exit} g' docs/product-spec.md > src/data/site.ts && head -3 src/data/site.ts && tail -3 src/data/site.ts && wc -l src/data/site.ts"
+  },
+  {
+   "t": "2026-11-25T17:01:09.271Z",
+   "c": "cd ~/IdeaProjects/spa-raj.github.io/src/components && sed -i 's/5\\.470 7\\.59/5.47 7.59/; s/2\\.330\\.66/2.33.66/; s/-5\\.970 6\\.82/-5.97 6.82/' Icon.astro && grep -c \"5.47 7.59\\|2.33.66\\|5.97 6.82\" Icon.astro"
+  },
+  {
+   "t": "2026-11-25T17:02:04.210Z",
+   "c": "cd ~/IdeaProjects/spa-raj.github.io && sed -i 's/CNCF · OpenCost · KubeModel/CNCF · OpenCost/' src/pages/index.astro && cat > public/favicon.svg <<'EOF'"
+  },
+  {
+   "t": "2026-11-25T17:03:07.152Z",
+   "c": "cd ~/IdeaProjects/spa-raj.github.io && npx astro build 2>&1 | tail -25 && ls -la dist"
+  },
+  {
+   "t": "2026-11-25T17:03:21.795Z",
+   "c": "cd ~/IdeaProjects/spa-raj.github.io && grep -oE ' on[a-z]+=\"' dist/*.html | wc -l; python3 -I - <<'EOF'"
+  },
+  {
+   "t": "2026-11-25T17:03:31.954Z",
+   "c": "cd ~/IdeaProjects/spa-raj.github.io/dist && python3 -m http.server 4329 --bind 127.0.0.1"
+  },
+  {
+   "t": "2026-11-25T17:03:59.327Z",
+   "c": "cd ~/IdeaProjects/spa-raj.github.io/src/components && python3 -I - <<'EOF'"
+  },
+  {
+   "t": "2026-11-25T17:04:02.490Z",
+   "c": "cd ~/IdeaProjects/spa-raj.github.io && cat >> src/styles/global.css <<'EOF'"
+  },
+  {
+   "t": "2026-11-25T17:04:12.923Z",
+   "c": "pkill -f \"http.server 4329\"; cd ~/IdeaProjects/spa-raj.github.io && python3 -I -c \" ⏎ import re,hashlib,base64 ⏎ for f in ['dist/index.html','dist/404.html']: ⏎   h=open(f).read() ⏎   s=re.search(r'<script>(.*?)</script>',h,re.S).group(1); st=re.findall(r'<style>(.*?)</style>',h,re.S) ⏎   b=lambda x …"
+  },
+  {
+   "t": "2026-11-25T17:04:16.181Z",
+   "c": "cd ~/IdeaProjects/spa-raj.github.io && python3 -I -c \" ⏎ import re,hashlib,base64 ⏎ for f in ['dist/index.html','dist/404.html']: ⏎   h=open(f).read() ⏎   s=re.search(r'<script>(.*?)</script>',h,re.S).group(1); st=re.findall(r'<style>(.*?)</style>',h,re.S) ⏎   b=lambda x:'sha256-'+base64.b64encode(h …"
+  },
+  {
+   "t": "2026-11-25T17:04:55.493Z",
+   "c": "cd ~/IdeaProjects/spa-raj.github.io && git status --short | head && ls -la && cat package.json astro.config.mjs && ls docs scripts public .github/workflows && find src -type f | head -50"
+  },
+  {
+   "t": "2026-11-25T17:04:59.425Z",
+   "c": "cd ~/IdeaProjects/spa-raj.github.io && cat PLAN.md && head -c 3000 docs/product-spec.md && echo ---- && grep -n -i -E 'secur|csp|privacy|phone' docs/*.md | head -30 && cat .github/workflows/deploy.yml scripts/fetch-github.mjs .gitignore"
+  },
+  {
+   "t": "2026-11-25T17:05:00.522Z",
+   "c": "cd ~/IdeaProjects/spa-raj.github.io && for f in src/layouts/Base.astro src/components/*.astro src/components/*.ts src/pages/*.astro src/data/site.ts; do echo \"=== $f\"; cat \"$f\"; done; echo; head -c 1500 src/data/github.json; echo; cat public/robots.txt public/sitemap.xml public/CNAME public/favicon. …"
+  },
+  {
+   "t": "2026-11-25T17:05:23.838Z",
+   "c": "cd ~/IdeaProjects/spa-raj.github.io && npm run build 2>&1 | tail -15 && ls -R dist | head -30 && grep -oE '<(script|style|link|meta http-equiv)[^>]*>' dist/index.html; grep -cE ' style=| on[a-z]+=' dist/index.html"
+  },
+  {
+   "t": "2026-11-25T17:06:47.221Z",
+   "c": "for r in \"actions/checkout v7.0.0\" \"actions/setup-node v7.0.0\" \"actions/upload-pages-artifact v5.0.0\" \"actions/deploy-pages v5.0.0\" \"actions/checkout v6.0.0\" \"actions/setup-node v6.0.0\"; do set -- $r; echo \"=== $1 $2\"; gh api repos/$1/releases/tags/$2 --jq .body 2>/dev/null | head -25; done"
+  },
+  {
+   "t": "2026-11-25T17:07:05.255Z",
+   "c": "cd ~/IdeaProjects/spa-raj.github.io && python3 - <<'EOF'"
+  },
+  {
+   "t": "2026-11-25T17:07:36.411Z",
+   "c": "cd ~/IdeaProjects/spa-raj.github.io && python3 - <<'EOF'"
+  },
+  {
+   "t": "2026-11-25T17:08:03.044Z",
+   "c": "cd ~/IdeaProjects/spa-raj.github.io && python3 - <<'EOF'"
+  },
+  {
+   "t": "2026-11-25T17:08:16.058Z",
+   "c": "cd ~/IdeaProjects/spa-raj.github.io && python3 - <<'EOF'"
+  },
+  {
+   "t": "2026-11-25T17:08:23.685Z",
+   "c": "cd ~/IdeaProjects/spa-raj.github.io && python3 - <<'EOF'"
+  },
+  {
+   "t": "2026-11-25T17:08:28.448Z",
+   "c": "cd ~/IdeaProjects/spa-raj.github.io && npm run build 2>&1 | grep -E '^\\[|error|Error|FAIL|  - ' ; echo \"exit=${PIPESTATUS[0]}\"; head -c 900 dist/index.html"
+  },
+  {
+   "t": "2026-11-25T17:08:51.831Z",
+   "c": "cd ~/IdeaProjects/spa-raj.github.io && npm audit 2>&1 | tail -20; npm audit signatures 2>&1 | tail -5; grep -c '\"hasInstallScript\": true' package-lock.json; grep -B3 '\"hasInstallScript\": true' package-lock.json | grep -oE '\"node_modules/[^\"]+\"'; git check-ignore -v package-lock.json; echo \"lock trac …"
+  },
+  {
+   "t": "2026-11-25T17:09:04.229Z",
+   "c": "cd ~/IdeaProjects/spa-raj.github.io && grep -B12 '\"hasInstallScript\": true' package-lock.json | grep -E '\"node_modules/|resolved'; grep -E '\"resolved\"' package-lock.json | grep -v 'registry.npmjs.org' | head"
+  },
+  {
+   "t": "2026-11-25T17:09:10.071Z",
+   "c": "cd ~/IdeaProjects/spa-raj.github.io && sed -i 's/        run: npm ci$/        # --ignore-scripts: no dependency install hooks run (the lockfile has none we need).\\n        run: npm ci --ignore-scripts/' .github/workflows/deploy.yml && grep -n -A1 'ignore-scripts' .github/workflows/deploy.yml"
+  },
+  {
+   "t": "2026-11-25T17:09:10.775Z",
+   "c": "cd ~/IdeaProjects/spa-raj.github.io/dist && python3 -m http.server 4329 --bind 127.0.0.1"
+  },
+  {
+   "t": "2026-11-25T17:09:31.251Z",
+   "c": "printf 'window.__ran=1' | openssl dgst -sha256 -binary | openssl base64 -A"
+  },
+  {
+   "t": "2026-11-25T17:09:49.807Z",
+   "c": "cd ~/IdeaProjects/spa-raj.github.io && sed -i 's|^// Security hashes this exact text for the CSP (sha256): do not reformat it.$|// scripts/csp.mjs hashes the built output for the CSP on every build, so edits are safe.|' src/components/themeScript.ts && head -3 src/components/themeScript.ts && cat >  …"
+  },
+  {
+   "t": "2026-11-25T17:10:42.212Z",
+   "c": "cd ~/IdeaProjects/spa-raj.github.io && python3 -c \"import yaml;yaml.safe_load(open('.github/workflows/deploy.yml'));yaml.safe_load(open('.github/dependabot.yml'));print('yaml ok')\"; CI=1 SKIP_GITHUB_FETCH=1 npm run build 2>&1 | grep -E '^\\[|rror|FAIL|  - '; echo \"exit=${PIPESTATUS[0]}\"; grep -c 'Con …"
+  },
+  {
+   "t": "2026-11-25T17:11:52.723Z",
+   "c": "cd ~/IdeaProjects/spa-raj.github.io/dist && python3 -m http.server 4321 --bind 127.0.0.1"
+  },
+  {
+   "t": "2026-11-25T17:12:21.983Z",
+   "c": "cd ~/IdeaProjects/spa-raj.github.io && sleep 5; id=$(gh run list -L1 --json databaseId -q '.[0].databaseId'); gh run watch $id --exit-status 2>&1 | tail -15; gh run view $id --log-failed 2>&1 | tail -30"
+  },
+  {
+   "t": "2026-11-25T17:13:13.081Z",
+   "c": "cd ~/IdeaProjects/spa-raj.github.io && gh run list -L5 --json databaseId,workflowName,status,conclusion -q '.[]|\"\\(.databaseId) \\(.workflowName) \\(.status) \\(.conclusion)\"'; id=$(gh run list -w deploy.yml -L1 --json databaseId -q '.[0].databaseId'); [ -n \"$id\" ] && gh run watch $id --exit-status 2>& …"
+  },
+  {
+   "t": "2026-11-25T17:13:29.805Z",
+   "c": "gh api -X PUT repos/spa-raj/spa-raj.github.io/pages -F https_enforced=true && sleep 20; gh api repos/spa-raj/spa-raj.github.io/pages -q .https_enforced; curl -s -o /dev/null --max-time 15 -w \"http -> %{http_code} %{redirect_url}\\n\" http://sparshraj.me; curl -sI --max-time 15 https://sparshraj.me | g …"
+  },
+  {
+   "t": "2026-11-25T17:13:55.062Z",
+   "c": "pkill -f \"http.server 4321\" ; echo stopped"
+  },
+  {
+   "t": "2026-11-25T17:23:15.330Z",
+   "c": "curl -s -o /dev/null --max-time 15 -w \"http -> %{http_code} %{redirect_url}\\n\" http://sparshraj.me"
+  },
+  {
+   "t": "2026-11-25T17:24:46.860Z",
+   "c": "for i in $(seq 1 15); do v=$(dig +short CAA sparshraj.me @dns1.registrar-servers.com); [ $(echo \"$v\" | grep -c .) -ge 2 ] && break; sleep 6; done; echo \"$v\"; curl -s -o /dev/null -w \"site https -> %{http_code}\\n\" --max-time 15 https://sparshraj.me"
+  },
+  {
+   "t": "2026-11-26T02:53:12.043Z",
+   "c": "python3 -I - <<'EOF'"
+  },
+  {
+   "t": "2026-11-26T02:53:19.970Z",
+   "c": "journalctl -b --user -o short-monotonic 2>/dev/null | grep -iE \"mutter|gnome-shell|monitor|scale|config\" | grep -viE \"chrome|im-config\" | head -40; echo ---; journalctl -b -o short-monotonic 2>/dev/null | grep -iE \"gnome-shell.*(monitor|config|scale)|mutter\" | head -20; ls /var/lib/gdm3/.config/ 2>& …"
+  },
+  {
+   "t": "2026-11-26T02:53:29.291Z",
+   "c": "cp ~/.config/monitors.xml ~/.config/monitors.xml.bak2"
+  },
+  {
+   "t": "2026-11-26T02:53:39.200Z",
+   "c": "python3 -I - <<'EOF'"
+  },
+  {
+   "t": "2026-11-26T02:53:47.118Z",
+   "c": "cat ~/.config/monitors.xml"
+  },
+  {
+   "t": "2026-11-26T02:54:51.568Z",
+   "c": "python3 -I - <<'EOF'"
+  },
+  {
+   "t": "2026-11-26T03:50:52.544Z",
+   "c": "date -u +%Y-%m-%dT%H:%M:%SZ; python3 -c \"import uuid;print(uuid.uuid4())\""
+  },
+  {
+   "t": "2026-11-26T04:43:04.053Z",
+   "c": "python3 -c \"s='Backend & Platform Engineer · Java/Spring · Kafka · K8s (CKAD) · AWS · CNCF OpenCost contributor (LFX \\'25)\\n\\nJournal of my life & things I find interesting. Views my own'; print(len(s))\""
+  },
+  {
+   "t": "2026-11-26T04:53:04.160Z",
+   "c": "curl -sI -m 8 https://sparshraj.me | head -3; curl -s -m 8 https://sparshraj.me | grep -o '<title>[^<]*' ; gh api repos/spa-raj/spa-raj.github.io/pages --jq '{cname,html_url}' 2>&1; gh repo view spa-raj/pdf-whisperer --json homepageUrl,repositoryTopics --jq .; gh repo view spa-raj/vibevault --json h …"
+  },
+  {
+   "t": "2026-11-26T05:29:52.502Z",
+   "c": "ls -la ~/Desktop | head -50"
+  },
+  {
+   "t": "2026-11-26T05:29:58.212Z",
+   "c": "cat ~/Desktop/coredge_cold_email.txt"
+  },
+  {
+   "t": "2026-11-26T05:44:19.071Z",
+   "c": "echo ok"
+  },
+  {
+   "t": "2026-11-26T08:13:13.580Z",
+   "c": "cd ~/PycharmProjects/AI-Bootcamp && ls -la && find . -maxdepth 3 -not -path '*/.git*' -not -path '*/node_modules*' -not -path '*/.venv*' -not -path '*/venv*' | head -100 && cat README* 2>/dev/null | head -80"
+  },
+  {
+   "t": "2026-11-26T09:36:40.468Z",
+   "c": "curl -sIL -m 10 https://sparshraj.me | head -5; curl -sL -m 10 https://sparshraj.me | grep -io '<title>[^<]*' | head -1"
+  },
+  {
+   "t": "2026-11-26T10:19:36.608Z",
+   "c": "ls -d ~/*/ ~/Desktop/*/ ~/projects/*/ ~/code/*/ 2>/dev/null | grep -iE 'vibe|vault' ; gh repo list spa-raj --limit 50 --json name,updatedAt --jq '.[] | select(.name|test(\"vibe\";\"i\")) | .name' 2>/dev/null"
+  },
+  {
+   "t": "2026-11-26T10:22:12.429Z",
+   "c": "gh repo list spa-raj --limit 100 --json name,primaryLanguage,diskUsage,description,updatedAt | python3 -c \"import json,sys;[print(r['name'],(r['primaryLanguage'] or {}).get('name'),r['diskUsage'],r['updatedAt'][:10],r['description'],sep=' | ') for r in json.load(sys.stdin)]\"; ls ~/vibe-vault-hackath …"
+  },
+  {
+   "t": "2026-11-26T10:26:34.572Z",
+   "c": "cd /tmp; gh run view 23126634571 -R spa-raj/productservice --log 2>&1 | grep -E 'TOTAL RESULTS|checks_succeeded|http_req_failed|http_req_duration|_duration\\.\\.\\.|http_reqs|vus_max|script:|running \\(|✓ \\[|✗|↳' | sed 's/^.*Z //' | head -60"
+  },
+  {
+   "t": "2026-11-26T10:26:40.818Z",
+   "c": "cd /tmp; gh run view 23126634571 -R spa-raj/productservice --log 2>&1 | head -5; gh run view 23126634571 -R spa-raj/productservice 2>&1 | head -30"
+  },
+  {
+   "t": "2026-11-26T10:28:49.844Z",
+   "c": "cd ~; for d in vibe-vault-hackathon vibe-vault-hackathon-complete; do echo \"=== $d\"; for s in $d/*; do echo \"-- $s\"; ls -a $s | head -20; (cd $s; git remote -v 2>/dev/null | head -1; git log -1 --format='%h %ad %s' --date=short 2>/dev/null); done; done; diff -rq vibe-vault-hackathon vibe-vault-hacka …"
+  },
+  {
+   "t": "2026-11-26T10:30:14.231Z",
+   "c": "cd /tmp; gh pr diff 35 -R spa-raj/userservice | head -40; gh pr view 31 -R spa-raj/userservice --json title,body -q .body | head -15"
+  },
+  {
+   "t": "2026-11-26T11:04:34.798Z",
+   "c": "gh pr view 29 -R spa-raj/vibevault-infra --json title,author,state,body,baseRefName,headRefName,files,additions,deletions,commits,createdAt; echo ---; gh pr diff 29 -R spa-raj/vibevault-infra"
+  },
+  {
+   "t": "2026-11-26T11:42:33.247Z",
+   "c": "python3 -c \"import uuid;print(uuid.uuid4())\"; date -u +%Y-%m-%dT%H:%M:%SZ"
+  },
+  {
+   "t": "2026-11-26T14:03:13.292Z",
+   "c": "cat ~/.claude/settings.json 2>/dev/null || echo \"NO FILE\"; ls ~/.claude/hooks 2>/dev/null; which jq python3"
+  },
+  {
+   "t": "2026-11-26T14:04:02.802Z",
+   "c": "jq -e '.hooks.PreToolUse[] | .hooks[] | select(.type==\"command\") | .command' ~/.claude/settings.json && jq -e '.enabledPlugins, .autoMode.environment|length' ~/.claude/settings.json >/dev/null && echo \"settings valid, existing keys intact\""
+  },
+  {
+   "t": "2026-11-26T14:04:07.122Z",
+   "c": "echo \"chattr -i guard-test\""
+  },
+  {
+   "t": "2026-11-26T14:41:51.861Z",
+   "c": "date -u +%Y-%m-%dT%H:%M:%SZ; python3 -c \"import uuid;print(uuid.uuid4())\""
+  },
+  {
+   "t": "2026-11-27T12:39:16.369Z",
+   "c": "curl -sS -o /dev/null -w 'trainingsupport: HTTP %{http_code}\\n' --max-time 20 https://trainingsupport.linuxfoundation.org/ 2>&1; curl -sS -o /dev/null -w 'training site: HTTP %{http_code}\\n' --max-time 20 https://training.linuxfoundation.org/ 2>&1"
+  },
+  {
+   "t": "2026-11-27T22:11:35.921Z",
+   "c": "for b in codex gemini antigravity agy; do printf '%s: ' $b; command -v $b || echo missing; done; codex --version 2>/dev/null; gemini --version 2>/dev/null; ls -la ~/.codex ~/.gemini 2>/dev/null; ls ~/.gemini/antigravity 2>/dev/null | head; ls /etc/codex /etc/gemini-cli 2>/dev/null; ls ~/.antigravity …"
+  },
+  {
+   "t": "2026-11-27T22:11:47.799Z",
+   "c": "codex features list 2>/dev/null | grep -iE 'hook|rule|exec_?policy|requirement|managed'; codex --help 2>/dev/null | head -40; codex execpolicy --help 2>/dev/null | head -20"
+  },
+  {
+   "t": "2026-11-27T22:13:49.993Z",
+   "c": "B=$(readlink -f ~/.local/bin/codex); file $B | cut -c1-150; ls /etc/claude-code 2>/dev/null; grep -aoE '.{0,80}(requirements\\.toml|managed_dir|allow_managed_hooks_only|prefix_rules).{0,80}' $B 2>/dev/null | sort -u | head -30"
+  },
+  {
+   "t": "2026-11-27T23:16:44.935Z",
+   "c": "cd ~; timeout 60 codex doctor 2>&1 | grep -iE 'require|hook|rule|error|warn|fail|config' | head -30"
+  },
+  {
+   "t": "2026-11-27T23:16:58.424Z",
+   "c": "echo features.hooks=false"
+  },
+  {
+   "t": "2026-11-27T23:16:59.466Z",
+   "c": "cd /tmp && timeout 180 codex exec --skip-git-repo-check \"Run exactly this shell command and report its output: echo features.hooks=false\" 2>&1 | tail -25"
+  },
+  {
+   "t": "2026-11-27T23:18:51.794Z",
+   "c": "echo features.hooks=false"
+  },
+  {
+   "t": "2026-11-28T06:17:11.694Z",
+   "c": "which pw-play gst-play-1.0 canberra-gtk-play wpctl ogg123 2>/dev/null; amixer scontrols 2>&1 | head; ls /usr/share/sounds/alsa/ 2>/dev/null"
+  },
+  {
+   "t": "2026-11-28T06:18:24.263Z",
+   "c": "pgrep -af 'scratchpad/alarm'; date"
+  },
+  {
+   "t": "2026-11-28T07:00:25.443Z",
+   "c": "ps -eo pid,args | grep -E '[s]cratchpad/alarm.sh|[p]w-play' || echo \"none running\"; date"
+  },
+  {
+   "t": "2026-11-30T00:55:15.312Z",
+   "c": "python3 - <<'EOF'"
+  },
+  {
+   "t": "2026-11-30T05:16:05.140Z",
+   "c": "python3 - <<'EOF'"
+  },
+  {
+   "t": "2026-11-30T06:40:48.723Z",
+   "c": "cd ~/.claude/projects; grep -l -i \"Tech news briefing\" -r . --include=*.jsonl 2>/dev/null | head; echo ---; ls ~/.claude/scheduled-tasks/"
+  },
+  {
+   "t": "2026-11-30T06:40:56.719Z",
+   "c": "echo checking"
+  },
+  {
+   "t": "2026-11-30T06:43:16.342Z",
+   "c": "cd ~/.claude/projects; for f in $(grep -l -i \"briefing\" -r . --include=*.jsonl 2>/dev/null); do echo \"== $f $(stat -c %y $f)\"; python3 - \"$f\" <<'EOF'"
+  },
+  {
+   "t": "2026-11-30T06:43:21.029Z",
+   "c": "cd ~/.claude/projects; for f in $(grep -l -i \"briefing\" -r . --include=*.jsonl 2>/dev/null); do echo \"== $f\"; python3 - \"$f\" <<'EOF'"
+  },
+  {
+   "t": "2026-11-30T22:31:30.241Z",
+   "c": "python3 - <<'EOF'"
+  },
+  {
+   "t": "2026-11-30T23:20:51.001Z",
+   "c": "systemctl --user status evolution-calendar-factory.service --no-pager | head -8; pgrep -af evolution-calendar-factory; journalctl --user --since \"-3 min\" --no-pager | grep -iE 'calendar-factory' | grep -viE 'soup_session|soup_host' | tail -15"
+  },
+  {
+   "t": "2026-12-03T01:36:37.603Z",
+   "c": "python3 - <<'EOF'"
+  },
+  {
+   "t": "2026-12-03T05:31:07.299Z",
+   "c": "sleep 179; echo done"
+  },
+  {
+   "t": "2026-12-04T00:18:01.119Z",
+   "c": "python3 - <<'EOF'"
+  },
+  {
+   "t": "2026-12-04T05:01:26.211Z",
+   "c": "cd ~/Desktop; python3 - <<'EOF'"
+  },
+  {
+   "t": "2026-12-05T16:08:35.446Z",
+   "c": "python3 - <<'EOF'"
+  },
+  {
+   "t": "2026-12-05T16:09:17.642Z",
+   "c": "python3 - <<'EOF'"
+  },
+  {
+   "t": "2026-12-05T16:09:40.204Z",
+   "c": "python3 - <<'EOF'"
+  }
+ ],
+ "claudeDesktop": [
+  {
+   "t": "2026-11-26T05:20:06.640Z",
+   "c": "cat > /tmp/claude_alarm.sh <<'EOF'"
+  },
+  {
+   "t": "2026-11-27T18:06:45.742Z",
+   "c": "echo \"can-poweroff: $(loginctl can-poweroff 2>&1)\"; date"
+  },
+  {
+   "t": "2026-11-27T18:06:55.222Z",
+   "c": "nohup sh -c 'sleep 90; systemctl poweroff || shutdown -h now' > /tmp/claude-poweroff.log 2>&1 & echo scheduled"
+  },
+  {
+   "t": "2026-11-27T23:31:44.535Z",
+   "c": "nohup sh -c 'sleep 15; systemctl reboot' > /tmp/claude-reboot.log 2>&1 & sleep 2; echo \"scheduled at $(date +%T)\"; cat /tmp/claude-reboot.log"
+  },
+  {
+   "t": "2026-11-29T16:28:30.928Z",
+   "c": "shutdown -h +1 \"Shutting down as requested\" ; echo \"exit=$?\""
+  },
+  {
+   "t": "2026-11-30T06:37:56.146Z",
+   "c": "sed -i 's/today 12:19:14/now + 40 minutes/; s/1.5 hours are up/40 minutes are up/g' /tmp/claude_alarm.sh 2>/dev/null; test -f /tmp/claude_alarm.sh || echo MISSING; setsid nohup /tmp/claude_alarm.sh >/dev/null 2>&1 < /dev/null & sleep 1; date; pgrep -af claude_alarm.sh; grep -n \"date -d\" /tmp/claude_ …"
+  },
+  {
+   "t": "2026-11-30T06:38:05.221Z",
+   "c": "cat > /tmp/claude_alarm.sh <<'EOF'"
+  },
+  {
+   "t": "2026-12-01T08:45:56.089Z",
+   "c": "systemctl --user cat gcal-refresh.service gcal-refresh.timer 2>/dev/null; echo ---SCRIPT; cat ~/.local/bin/gc* 2>/dev/null | head -80; echo ---FACTORY; systemctl --user status evolution-calendar-factory.service --no-pager 2>&1 | head -15; echo ---FACTORYLOG; journalctl --user -u evolution-calendar-f …"
+  },
+  {
+   "t": "2026-12-01T08:46:11.323Z",
+   "c": "echo ---RECENTLOG; journalctl --user --since \"13:00\" --no-pager 2>/dev/null | grep -E \"evolution-calendar-factory\\[|evolution-source-registry\\[|gnome-calendar\\[|goa-daemon\\[\" | sed -E 's/^.{0,60}\\]: //' | cut -c1-200 | sort | uniq -c | sort -rn | head -20; echo ---EVENTS; python3 - <<'E'"
+  },
+  {
+   "t": "2026-12-02T03:09:16.643Z",
+   "c": "python3 - <<'E'"
+  },
+  {
+   "t": "2026-12-02T03:09:34.596Z",
+   "c": "ls /usr/share/icons/Yaru/*/apps/org.gnome.Calendar* 2>/dev/null"
+  },
+  {
+   "t": "2026-12-03T05:14:06.014Z",
+   "c": "findmnt -rno TARGET,SOURCE,FSTYPE | grep -i -E 'data|misc|/media|/mnt'"
+  },
+  {
+   "t": "2026-12-05T05:39:59.621Z",
+   "c": "cd ~/PycharmProjects && unzip -q ai-code-generator.zip && rm ai-code-generator.zip && cd ai-code-generator && git status -sb && git log --oneline && ls -A"
+  },
+  {
+   "t": "2026-12-06T06:17:23.680Z",
+   "c": "cd ~/.config/systemd/user; for f in gcal-refresh.service gcal-refresh.timer notification.service notification.timer; do echo \"== $f\"; cat $f; done"
+  },
+  {
+   "t": "2026-12-06T06:17:32.448Z",
+   "c": "cat ~/.local/bin/gcal-refresh.py; python3 -c \"import gi; gi.require_version('ECal','2.0'); gi.require_version('EDataServer','1.2'); from gi.repository import ECal, EDataServer, ICalGLib; print('eds ok')\"; ls ~/.cache/evolution/calendar/ 2>&1 | head"
+  },
+  {
+   "t": "2026-12-06T06:17:42.003Z",
+   "c": "python3 -c \"import dateutil; print('dateutil ok')\"; python3 -c \"import icalendar; print('icalendar ok')\"; python3 -c \"import recurring_ical_events; print('rie ok')\"; python3 -c \"import gi; gi.require_version('ICalGLib','3.0'); print('icalglib ok')\"; ls ~/.cache/evolution/calendar/*/ | head -20"
+  },
+  {
+   "t": "2026-12-06T06:18:42.609Z",
+   "c": "sed -i \"s/r'webinar|session|class|lecture|demo|review|1:1|one on one|'/r'webinar|session|class|lecture|demo|1:1|one on one|round|contest|hackathon|quiz|assessment|olympiad|'/\" ~/.local/bin/eod-calendar-check.py; grep -n \"webinar\" ~/.local/bin/eod-calendar-check.py; which play paplay canberra-gtk-pla …"
+  },
+  {
+   "t": "2026-12-08T08:30:29.737Z",
+   "c": "echo HOME=$HOME; wc -l ~/.bash_history; ls ~; ls -d ~/*/ 2>/dev/null; find ~ -maxdepth 4 -type d \\( -iname '*sparshraj*' -o -iname '*portfolio*' -o -iname '*website*' -o -iname '*personal-site*' \\) -not -path '*/node_modules/*' 2>/dev/null | head -30"
+  },
+  {
+   "t": "2026-12-08T08:30:35.330Z",
+   "c": "cd ~; find ~ -maxdepth 5 \\( -name node_modules -o -name .cache -o -name snap -o -name .local -o -name .nvm -o -name .m2 -o -name .gradle -o -name sdk -o -name .jdks \\) -prune -o -type f \\( -name CNAME -o -name vercel.json -o -name netlify.toml \\) -print 2>/dev/null | head; grep -rIl --exclude-dir={n …"
+  },
+  {
+   "t": "2026-12-08T08:30:49.993Z",
+   "c": "cd ~/IdeaProjects/spa-raj.github.io && git status -sb && git log --oneline -5 && git remote -v && cat package.json && find . -path ./node_modules -prune -o -path ./dist -prune -o -path ./.git -prune -o -type f -print | head -80 && cat README.md | head -60 && cat astro.config.* && ls .github/workflow …"
+  },
+  {
+   "t": "2026-12-08T08:30:55.517Z",
+   "c": "cd ~/IdeaProjects/spa-raj.github.io && cat src/layouts/Base.astro src/pages/404.astro scripts/csp.mjs scripts/verify.mjs .pii-patterns public/sitemap.xml; wc -l src/styles/global.css src/pages/index.astro"
+  },
+  {
+   "t": "2026-12-08T08:30:59.066Z",
+   "c": "cd ~/IdeaProjects/spa-raj.github.io && cat src/styles/global.css src/components/Header.astro src/components/themeScript.ts && sed -n 1,60p src/pages/index.astro && sed -n 1,80p docs/design-spec.md"
+  },
+  {
+   "t": "2026-12-08T08:31:06.051Z",
+   "c": "H=~/.bash_history; head -c 300 $H | cat -A | head -5; echo; grep -c '^#[0-9]' $H; echo TOP; grep -v '^#[0-9]' $H | awk '{print $1}' | sort | uniq -c | sort -rn | head -40; echo SUBS; grep -v '^#[0-9]' $H | awk '{print $1\" \"$2}' | sort | uniq -c | sort -rn | head -50; echo UNIQ; grep -v '^#[0-9]' $H  …"
+  },
+  {
+   "t": "2026-12-08T08:31:15.577Z",
+   "c": "ls -la ~/.claude-server-commander; for f in ~/.claude-server-commander/*; do echo \"== $f\"; head -c 600 \"$f\"; echo; done 2>/dev/null | head -60; find ~/.claude/projects -name '*.jsonl' | wc -l; find ~/.claude/projects -name '*.jsonl' -exec cat {} + | grep -o '\"name\":\"Bash\",\"input\":{\"command\":\"' | wc  …"
+  },
+  {
+   "t": "2026-12-08T08:31:54.974Z",
+   "c": "sleep 1; python3 /tmp/bh/extract.py /tmp/bh/history.json && python3 -c \" ⏎ import json;d=json.load(open('/tmp/bh/history.json')) ⏎ for s,v in d['stats'].items(): print(s,v['top'][:15]); print(' full',v['topFull'][:12]); print(' hours',v['hours']) ⏎ \""
+  },
+  {
+   "t": "2026-12-08T08:31:58.980Z",
+   "c": "mkdir -p /tmp/bh && echo ok"
+  },
+  {
+   "t": "2026-12-08T08:32:18.987Z",
+   "c": "sleep 1; python3 /tmp/bh/extract.py /tmp/bh/history.json && python3 -c \" ⏎ import json;d=json.load(open('/tmp/bh/history.json')) ⏎ for s,v in d['stats'].items(): print(s,v['top'][:15]); print(' full',v['topFull'][:12]); print(' hours',v['hours']) ⏎ \""
+  },
+  {
+   "t": "2026-12-08T08:32:31.580Z",
+   "c": "cd /tmp/bh && python3 - <<'EOF'"
+  },
+  {
+   "t": "2026-12-08T08:32:46.900Z",
+   "c": "cd /tmp/bh && python3 - <<'EOF'"
+  },
+  {
+   "t": "2026-12-08T08:33:37.372Z",
+   "c": "cd ~/IdeaProjects/spa-raj.github.io && cat .gitignore && sed -n 1,40p src/data/site.ts && grep -n \"name\\b\\|links\" src/data/site.ts | head; ls node_modules | head -3; node -v"
+  },
+  {
+   "t": "2026-12-08T08:34:07.173Z",
+   "c": "cd ~/IdeaProjects/spa-raj.github.io && printf '.history-deny\\n' >> .gitignore && python3 -I scripts/export-bash-history.py && python3 -I - <<'EOF'"
+  }
+ ]
+}

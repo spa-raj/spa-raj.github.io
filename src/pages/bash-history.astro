@@ -1,0 +1,518 @@
+---
+// /bash-history: a roast of my shell history, generated from src/data/bash-history.json
+// (refresh it locally with `python3 -I scripts/export-bash-history.py`).
+// Every number below is computed from that file at build time; meme lines only show
+// commands that are actually in the data, so a refresh never shows stale jokes.
+import Base from "../layouts/Base.astro";
+import data from "../data/bash-history.json";
+
+type Entry = { t: string | null; c: string };
+const bash = data.bash as [string, number][];
+const cc = data.claudeCode as Entry[];
+const cdesk = data.claudeDesktop as Entry[];
+const claudeAll = [...cc, ...cdesk];
+
+const counts = new Map<string, number>();
+for (const [c, k] of bash) counts.set(c, (counts.get(c) ?? 0) + k);
+const n = (c: string) => counts.get(c) ?? 0;
+const nRe = (re: RegExp) => [...counts].reduce((s, [c, k]) => s + (re.test(c) ? k : 0), 0);
+const inBash = (c: string) => counts.has(c);
+const inClaude = (c: string) => claudeAll.some((x) => x.c === c);
+const fmt = (x: number) => x.toLocaleString("en-US");
+
+const total = [...counts.values()].reduce((a, b) => a + b, 0);
+const hidden = data.raw.bash - total + (data.raw.claudeCode - cc.length) + (data.raw.claudeDesktop - cdesk.length);
+const claudeTotal = claudeAll.length;
+
+// Top first-words for the leaderboard
+const word = (c: string) => (c.replace(/^(sudo|!)\s+/, "").split(/\s+/)[0] || "").replace(/^.*\//, "");
+const wordCounts = new Map<string, number>();
+for (const [c, k] of counts) wordCounts.set(word(c), (wordCounts.get(word(c)) ?? 0) + k);
+const top = [...wordCounts].filter(([w]) => w).sort((a, b) => b[1] - a[1]).slice(0, 10);
+const topMax = top[0]?.[1] ?? 1;
+
+// Headline numbers
+const apt = nRe(/^sudo apt(-get)? /);
+const aptPct = Math.round((apt / total) * 100);
+const aptUpgrade = n("sudo apt upgrade");
+const aptUpdate = n("sudo apt update");
+const clear = n("clear");
+const claudeUpdate = n("claude update");
+const codexUpdate = n("codex update");
+const gitStatus = nRe(/^git status/);
+const gitCommit = nRe(/^git commit/);
+const gitPush = nRe(/^git\s+push/);
+const memWhy = nRe(/^mem --why/);
+const statusRatio = gitCommit ? (gitStatus / gitCommit).toFixed(1) : "∞";
+const updates = aptUpgrade + aptUpdate + claudeUpdate + codexUpdate;
+
+// Me vs Claude
+const avg = (xs: string[]) => Math.round(xs.reduce((s, c) => s + c.length, 0) / Math.max(xs.length, 1));
+const myAvg = Math.round([...counts].reduce((s, [c, k]) => s + c.length * k, 0) / total);
+const claudeAvg = avg(claudeAll.map((x) => x.c));
+const claudeCd = cc.filter((x) => x.c.startsWith("cd ")).length;
+const claudeCdPct = Math.round((claudeCd / Math.max(cc.length, 1)) * 100);
+const claudePipes = claudeAll.reduce((s, x) => s + (x.c.match(/(?<!\|)\|(?!\|)/g)?.length ?? 0), 0);
+const claudeHeads = claudeAll.filter((x) => /\|\s*(head|tail)\b/.test(x.c)).length;
+const claudeHeredocs = claudeAll.filter((x) => x.c.includes("<<")).length;
+const claudeSleeps = claudeAll.filter((x) => /\bsleep \d/.test(x.c)).length;
+const powerMoves = cdesk.filter((x) => /systemctl (poweroff|reboot)|shutdown -h/.test(x.c)).map((x) => x.c);
+
+// Claude by hour of day (IST)
+const hours = Array.from({ length: 24 }, () => 0);
+for (const x of claudeAll) {
+  if (!x.t) continue;
+  const d = new Date(x.t);
+  hours[(d.getUTCHours() * 60 + d.getUTCMinutes() + 330) / 60 % 24 | 0]++;
+}
+const hourMax = Math.max(...hours, 1);
+const peak = hours.indexOf(hourMax);
+const hourLabel = (h: number) => `${h % 12 || 12} ${h < 12 ? "AM" : "PM"}`;
+
+// Meme material: only lines that exist in the data survive
+const typos = [
+  ["clera", "clear"], ["cleart", "clear"], ["cleatr", "clear"], ["rebooy", "reboot"],
+  ["cladude", "claude"], ["clsude update", "claude update"], ["claude updat4", "claude update"],
+  ["claude updaet", "claude update"], ["codex uopdate", "codex update"], ["sudo aptnupdate", "sudo apt update"],
+  ["sudo apt ugrade", "sudo apt upgrade"], ["sudo apt autremove", "sudo apt autoremove"],
+  ["sudo apt upgradesudo apt upgrade", "sudo apt upgrade (once is enough)"], ["l;s", "ls"], ["sls", "ls"],
+  ["cd ....", "cd ../.."], ["k config get-contextg", "k config get-contexts"],
+].filter(([t]) => inBash(t));
+
+const dockerBrain = ["docker images delete  d324b0f7ed24 0b2a5c6e5be1 4df5c34dc412", "docker images help", "docker images --help",
+  "docker images rm d324b0f7ed24", "docker image rm d324b0f7ed24"].filter(inBash);
+
+const kaggle = [
+  ["sudo install kaggle", "Bargaining with a command that isn't a package manager"],
+  ["sudo apt install kaggle", "apt has never heard of it"],
+  ["pip install kaggle install kaggle", "Saying it twice, louder"],
+  ["apt install python3-kaggle", "Guessing package names"],
+  ["sudo apt install python3-kaggle", "Guessing package names, with sudo this time"],
+  ["uv add kaggle", "Acceptance (in the wrong project)"],
+  ["uv tool install kaggle 2>&1 | tail -5; ls ~/.kaggle 2>&1; ls ~/.config/kaggle 2>&1", "Claude Code does it in one line"],
+].filter(([c]) => inBash(c) || inClaude(c));
+
+const exorcism = ["sudo apt remove --purge awscli", "sudo snap remove aws-cli", "pip3 uninstall awscli", "sudo rm /usr/local/bin/aws",
+  "sudo rm /usr/local/bin/aws_completer", "sudo rm -rf /usr/local/aws-cli", "rm -rf ~/.aws"].filter(inBash);
+const resurrection = ["curl -fsSL https://awscli.amazonaws.com/v2/install.sh | bash", "! uv tool install awscli"].find(inBash);
+
+const english = ["delete old-version folders in ~/.cache/JetBrains", "speed test", "python upgrade", "python3 upgrade", "ns lookup",
+  "mem RAM and swap", "minikube kubernetes-list", "sudo apt status", "sudo apt git update", "docker list"].filter(inBash);
+
+const rmTalk = ["rm auction-website", "rm rf auction-website", "rm -r auction-website"].filter(inBash);
+const aptTalk = ["sudo apt upgrade --help", "sudo apt upgrade --force", "sudo apt upgrade --all", "sudo apt upgraded"].filter(inBash);
+const purge = ["rm -rf ~/.cache/*", "npm cache clean --force        # ~15 GB", "go clean -modcache             # several GB",
+  "docker system prune -a --volumes", "rm -rf ~/.gradle/caches", "rm -rf ~/.m2/repository", "huggingface-cli delete-cache", "sudo ncdu /"].filter(inBash);
+
+// Full logs
+const fmtTime = (t: string | null) => {
+  if (!t) return "";
+  const d = new Date(new Date(t).getTime() + 330 * 60000);
+  return d.toISOString().slice(0, 16).replace("T", " ");
+};
+---
+<Base title="~/.bash_history, roasted | Sparsh Raj" description="An honest, slightly embarrassing, meme-ified look at my shell history, plus every command Claude ran on my laptop.">
+  <div class="bh">
+    <section class="hero bh-hero" aria-labelledby="bh-heading">
+      <div class="wrap">
+        <p class="bh-back"><a href="/">← back to sparshraj.me</a></p>
+        <p class="eyebrow">~/.bash_history · a roast</p>
+        <h1 id="bh-heading"><span class="prompt" aria-hidden="true">$</span> history <span class="pipe">|</span> roast<span class="cursor" aria-hidden="true"></span></h1>
+        <p class="lede">{fmt(total)} commands typed by me, {fmt(claudeTotal)} run by Claude on my behalf, and a disturbing amount of <code>sudo apt upgrade</code>. Every number here is real.</p>
+        <dl class="bh-stats">
+          <div><dt>commands I typed</dt><dd>{fmt(total)}</dd></div>
+          <div><dt>commands Claude ran</dt><dd>{fmt(claudeTotal)}</dd></div>
+          <div><dt>of mine are apt</dt><dd>{aptPct}%</dd></div>
+          <div><dt>times I typed <code>clear</code></dt><dd>{fmt(clear)}</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        {[0, 1].map(() => <span>{typos.map(([t]) => <><code>{t}</code><b>✦</b></>)}</span>)}
+      </div>
+    </div>
+
+    <section class="section wide" aria-labelledby="board-heading">
+      <div class="wrap">
+        <h2 class="label" id="board-heading"><span class="idx" aria-hidden="true">01 /</span> Leaderboard</h2>
+        <div class="body">
+          <p class="prose">My ten most-used commands. One of these is a package manager. One is a coding agent. One is me hiding the evidence.</p>
+          <svg class="bars" viewBox={`0 0 440 ${top.length * 34}`} role="img" aria-label={top.map(([w, k]) => `${w}: ${k}`).join(", ")}>
+            {top.map(([w, k], i) => (
+              <g>
+                <text class="bar-label" x="0" y={i * 34 + 21}>{w}</text>
+                <rect class={i === 0 ? "bar bar-hot" : "bar"} x="84" y={i * 34 + 6} height="22" rx="3" width={Math.max(4, (k / topMax) * 300)} />
+                <text class="bar-val" x={90 + Math.max(4, (k / topMax) * 300)} y={i * 34 + 22}>{k}</text>
+              </g>
+            ))}
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wide" aria-labelledby="memes-heading">
+      <div class="wrap">
+        <h2 class="label" id="memes-heading"><span class="idx" aria-hidden="true">02 /</span> The memes</h2>
+        <div class="body memes">
+
+          <article class="meme m-nahyeah">
+            <p class="fmt">format: nah / yeah</p>
+            <div class="panel nah"><span class="hand" aria-hidden="true">✋</span><div><code>git commit</code><small>{gitCommit} times, ever</small></div></div>
+            <div class="panel yeah"><span class="hand" aria-hidden="true">👉</span><div><code>sudo apt upgrade</code><small>{aptUpgrade} times and counting</small></div></div>
+          </article>
+
+          <article class="meme m-sticker">
+            <p class="fmt">format: relationship status</p>
+            <p class="big">{statusRatio}×</p>
+            <p>I run <code>git status</code> {statusRatio} times for every <code>git commit</code>.</p>
+            <p class="punch">Always checking in. Never committing.</p>
+          </article>
+
+          <article class="meme m-meter">
+            <p class="fmt">format: priorities</p>
+            <h3>Things kept up to date</h3>
+            <ul class="meter">
+              <li><span>Ubuntu packages</span><meter min="0" max="100" value="100"></meter><b>{aptUpgrade + aptUpdate}</b></li>
+              <li><span>Claude Code</span><meter min="0" max="100" value="100"></meter><b>{claudeUpdate}</b></li>
+              <li><span>Codex</span><meter min="0" max="100" value={Math.min(100, Math.round((codexUpdate / Math.max(claudeUpdate, 1)) * 100))}></meter><b>{codexUpdate}</b></li>
+              <li><span>My GitHub repos</span><meter min="0" max="100" value={Math.max(3, Math.round((gitPush / Math.max(claudeUpdate, 1)) * 100))}></meter><b>{gitPush}</b></li>
+            </ul>
+            <p class="punch">My AI agents get patched more often than my code gets pushed. That's {fmt(updates)} updates against {gitPush} pushes.</p>
+          </article>
+
+          <article class="meme m-lineup">
+            <p class="fmt">format: police lineup</p>
+            <h3>Typo Hall of Fame</h3>
+            <ol class="lineup">
+              {typos.map(([t, meant], i) => (
+                <li><span class="mug">#{String(i + 1).padStart(2, "0")}</span><code>{t}</code><small>→ {meant}</small></li>
+              ))}
+            </ol>
+            <p class="small muted">Hover a mugshot to see what I meant.</p>
+            <p class="punch">bash: command not found. Me: it was found in my heart.</p>
+          </article>
+
+          {dockerBrain.length > 2 && (
+            <article class="meme m-brain">
+              <p class="fmt">format: expanding brain</p>
+              <h3>Deleting one Docker image</h3>
+              <ol class="brain">
+                {dockerBrain.map((c, i) => <li class={`lvl lvl-${Math.min(i, 4)}`}><code>{c}</code></li>)}
+              </ol>
+              <p class="punch">Five tries. One letter: image, not images.</p>
+            </article>
+          )}
+
+          {kaggle.length > 3 && (
+            <article class="meme m-grief">
+              <p class="fmt">format: the stages of grief</p>
+              <h3>Installing <code>kaggle</code></h3>
+              <ol class="stages">
+                {kaggle.map(([c, why]) => <li><code>{c}</code><small>{why}</small></li>)}
+              </ol>
+            </article>
+          )}
+
+          {exorcism.length > 3 && (
+            <article class="meme m-exorcism">
+              <p class="fmt">format: exorcism checklist</p>
+              <h3>Removing the AWS CLI, thoroughly</h3>
+              <ul class="checks">
+                {exorcism.map((c) => <li><code>{c}</code></li>)}
+              </ul>
+              {resurrection && <p class="twist">…later that day: <code>{resurrection}</code></p>}
+              <p class="punch">It always comes back.</p>
+            </article>
+          )}
+
+          {english.length > 2 && (
+            <article class="meme m-chat">
+              <p class="fmt">format: wrong chat window</p>
+              <h3>When you forget bash isn't a chatbot</h3>
+              <div class="chat">
+                {english.map((c) => (
+                  <>
+                    <p class="me"><code>{c}</code></p>
+                    <p class="them">bash: command not found</p>
+                  </>
+                ))}
+              </div>
+            </article>
+          )}
+
+          {rmTalk.length > 1 && (
+            <article class="meme m-chat m-small">
+              <p class="fmt">format: negotiation</p>
+              <h3>Persuading <code>rm</code></h3>
+              <div class="chat">
+                {rmTalk.map((c, i) => (
+                  <>
+                    <p class="me"><code>{c}</code></p>
+                    <p class="them">{i === rmTalk.length - 1 ? "✓ ok fine" : i === 0 ? "rm: it's a directory" : "rm: rf is not a file, it's a vibe"}</p>
+                  </>
+                ))}
+              </div>
+            </article>
+          )}
+
+          {aptTalk.length > 1 && (
+            <article class="meme m-sticker m-yellow">
+              <p class="fmt">format: apt is not a genie</p>
+              <ul class="plain">{aptTalk.map((c) => <li><code>{c}</code></li>)}</ul>
+              <p class="punch">Flags I made up hoping apt would try harder.</p>
+            </article>
+          )}
+
+          <article class="meme m-counter">
+            <p class="fmt">format: odometer</p>
+            <p class="odo" aria-label={`${clear} clears`}>{String(clear).padStart(4, "0").split("").map((d) => <span>{d}</span>)}</p>
+            <p><code>clear</code>: the terminal version of closing 47 tabs and saying you're organized now.</p>
+          </article>
+
+          {memWhy > 0 && (
+            <article class="meme m-sticker m-pink">
+              <p class="fmt">format: toddler</p>
+              <p class="big">why?</p>
+              <p>Ran <code>mem --why</code> {memWhy} times. My RAM still hasn't given a satisfying answer.</p>
+            </article>
+          )}
+
+          {purge.length > 3 && (
+            <article class="meme m-purge">
+              <p class="fmt">format: spring cleaning</p>
+              <h3>Disk at 98%: a recovery story</h3>
+              <ul class="plain">{purge.map((c) => <li><code>{c}</code></li>)}</ul>
+              <p class="punch">Fear is a fine motivator. So is <code>-rf</code>.</p>
+            </article>
+          )}
+        </div>
+      </div>
+    </section>
+
+    <section class="section wide" aria-labelledby="claude-heading">
+      <div class="wrap">
+        <h2 class="label" id="claude-heading"><span class="idx" aria-hidden="true">03 /</span> Meanwhile, Claude</h2>
+        <div class="body memes">
+          <article class="meme m-vs">
+            <p class="fmt">format: me vs the agent</p>
+            <table>
+              <thead><tr><th scope="col"></th><th scope="col">me</th><th scope="col">Claude</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">avg command length</th><td>{myAvg} chars</td><td>{claudeAvg} chars</td></tr>
+                <tr><th scope="row">pipes</th><td>sometimes</td><td>{claudePipes}</td></tr>
+                <tr><th scope="row">typos</th><td>{typos.length}+</td><td>0</td></tr>
+                <tr><th scope="row">uses <code>clear</code></th><td>{clear}×</td><td>never</td></tr>
+              </tbody>
+            </table>
+            <p class="punch">I type <code>ls</code>. Claude types a short story.</p>
+          </article>
+
+          <article class="meme m-sticker">
+            <p class="fmt">format: lost tourist</p>
+            <p class="big">{claudeCdPct}%</p>
+            <p>of Claude Code's commands start with <code>cd</code>. It has no memory of where it is, and honestly, relatable.</p>
+          </article>
+
+          <article class="meme m-sticker m-yellow">
+            <p class="fmt">format: skimmer</p>
+            <p class="big">{claudeHeads}</p>
+            <p>commands piped into <code>head</code> or <code>tail</code>. Claude doesn't read the whole thing either.</p>
+          </article>
+
+          <article class="meme m-sticker m-pink">
+            <p class="fmt">format: inception</p>
+            <p class="big">{claudeHeredocs}</p>
+            <p>heredocs. Python, inside bash, inside JSON, inside a chat. We have to go deeper.</p>
+          </article>
+
+          {powerMoves.length > 0 && (
+            <article class="meme m-power">
+              <p class="fmt">format: “I'm just a language model”</p>
+              <h3>Asked Claude to turn off my laptop</h3>
+              <ul class="plain">{powerMoves.map((c) => <li><code>{c}</code></li>)}</ul>
+              <p class="punch">{powerMoves.length} different ways. It has no hands, and it found all of them.</p>
+            </article>
+          )}
+
+          <article class="meme m-hours">
+            <p class="fmt">format: night owl</p>
+            <h3>When Claude touches my shell (IST)</h3>
+            <svg class="hours" viewBox="0 0 480 150" role="img" aria-label={`Claude shell commands by hour; busiest at ${hourLabel(peak)}`}>
+              {hours.map((k, h) => (
+                <rect class={h === peak ? "hbar bar-hot" : "hbar"} x={h * 20 + 2} y={120 - (k / hourMax) * 110} width="16" height={Math.max(1, (k / hourMax) * 110)} rx="2" />
+              ))}
+              {[0, 6, 12, 18].map((h) => <text class="hlabel" x={h * 20 + 2} y="142">{hourLabel(h)}</text>)}
+            </svg>
+            <p class="punch">Peak hour: {hourLabel(peak)}. {claudeSleeps > 0 ? `It also ran sleep ${claudeSleeps} times, which is more than I do.` : ""}</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wide" id="log" aria-labelledby="log-heading">
+      <div class="wrap">
+        <h2 class="label" id="log-heading"><span class="idx" aria-hidden="true">04 /</span> The receipts</h2>
+        <div class="body">
+          <p class="prose">The full log, in order. Anything that could hold a secret or something personal (tokens, env vars, emails, IPs, ssh, auth headers, long opaque strings) is dropped completely, not masked: {fmt(hidden)} lines didn't make the cut. Repeats in a row are folded into ×n. Raw JSON lives at <a href="/api/bash-history.json">/api/bash-history.json</a>.</p>
+          <details class="log">
+            <summary>me, ~/.bash_history <span class="muted">({fmt(total)})</span></summary>
+            <ol>{bash.map(([c, k]) => <li><code>{c}</code>{k > 1 && <span class="times">×{k}</span>}</li>)}</ol>
+          </details>
+          <details class="log">
+            <summary>Claude Code <span class="muted">({fmt(cc.length)})</span></summary>
+            <ol>{cc.map((x) => <li><time>{fmtTime(x.t)}</time><code>{x.c}</code></li>)}</ol>
+          </details>
+          <details class="log">
+            <summary>Claude Desktop <span class="muted">({fmt(cdesk.length)})</span></summary>
+            <ol>{cdesk.map((x) => <li><time>{fmtTime(x.t)}</time><code>{x.c}</code></li>)}</ol>
+          </details>
+          <p class="small muted">Last refreshed {data.generatedAt}. <a href="/">← back to sparshraj.me</a></p>
+        </div>
+      </div>
+    </section>
+  </div>
+</Base>
+
+<style>
+  .bh {
+    --hl: #FFE45C; --pink: #FF7AB6; --ink: #17181A; --term: #0E1012; --term-text: #9BF6D9;
+    --tilt: 0deg; --pink-ink: #B0125E;
+  }
+  @media (prefers-color-scheme: dark) { :global(:root:not([data-theme="light"])) .bh { --pink-ink: #FF7AB6; } }
+  :global(:root[data-theme="dark"]) .bh { --pink-ink: #FF7AB6; }
+  .bh code { font-family: var(--font-mono); font-size: 0.92em; overflow-wrap: anywhere; }
+  .bh-back { margin-bottom: var(--space-l); font: var(--step--1)/1.5 var(--font-mono); }
+  .bh-hero h1 { font-family: var(--font-mono); letter-spacing: -0.03em; }
+  .prompt { color: var(--accent); margin-inline-end: 0.3em; }
+  .pipe { color: var(--pink); }
+  .cursor { display: inline-block; width: 0.55em; height: 0.9em; margin-inline-start: 0.1em; background: var(--accent); vertical-align: -0.08em; }
+  .bh-stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-m); margin-top: var(--space-xl); }
+  .bh-stats > div { display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: var(--space-3xs); border-left: 3px solid var(--accent); padding-left: var(--space-s); }
+  .bh-stats dd { font: var(--weight-medium) var(--step-3)/1.1 var(--font-mono); font-variant-numeric: tabular-nums; }
+  .bh-stats dt { font-size: var(--step--1); color: var(--muted); }
+  @media (min-width: 40rem) { .bh-stats { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+
+  .marquee { overflow: hidden; border-block: var(--hairline); background: var(--ink); color: var(--hl); padding-block: var(--space-xs); }
+  .marquee-track { display: flex; width: max-content; }
+  .marquee-track span { display: flex; align-items: center; gap: var(--space-s); padding-inline-end: var(--space-s); font: var(--step-0)/1 var(--font-mono); white-space: nowrap; }
+  .marquee-track b { color: var(--pink); font-weight: 400; }
+
+  .bars, .hours { width: 100%; height: auto; overflow: visible; }
+  .bars { max-width: 44rem; }
+  .bar, .hbar { fill: var(--accent); opacity: 0.75; }
+  .bar-hot { fill: var(--pink); opacity: 1; }
+  .bar-label, .bar-val, .hlabel { font: 14px var(--font-mono); fill: var(--text); }
+  .bar-val, .hlabel { fill: var(--muted); }
+  .hlabel { font-size: 10px; }
+
+  .memes { columns: 3 17rem; column-gap: var(--space-m); }
+  .body.memes > * + * { margin-top: 0; }
+  .memes > .meme { break-inside: avoid; margin-bottom: var(--space-l); }
+  .meme {
+    position: relative; display: grid; gap: var(--space-xs); padding: var(--space-m);
+    background: var(--surface); border: 2px solid var(--text); border-radius: var(--radius-m);
+    box-shadow: 5px 5px 0 var(--text); rotate: var(--tilt);
+    transition: rotate var(--dur-base) var(--ease-out), translate var(--dur-base) var(--ease-out), box-shadow var(--dur-base) var(--ease-out);
+  }
+  .meme:nth-child(3n + 1) { --tilt: -0.6deg; }
+  .meme:nth-child(3n + 2) { --tilt: 0.5deg; }
+  .meme:nth-child(4n) { --tilt: -0.2deg; }
+  .meme:hover { rotate: 0deg; translate: -2px -2px; box-shadow: 8px 8px 0 var(--accent); }
+  .meme h3 { font-size: var(--step-1); line-height: 1.25; }
+  .fmt { justify-self: start; font: var(--step--2)/1 var(--font-mono); text-transform: uppercase; letter-spacing: 0.08em;
+    background: var(--text); color: var(--bg); padding: 0.35em 0.6em; border-radius: var(--radius-s); }
+  .punch { font-weight: var(--weight-bold); }
+  .big { font: var(--weight-bold) clamp(3rem, 2rem + 4vw, 4.5rem)/1 var(--font-mono); letter-spacing: -0.04em; }
+  .plain li + li, .checks li + li { margin-top: var(--space-3xs); }
+
+  .m-yellow { background: var(--hl); color: var(--ink); }
+  .m-pink { background: var(--pink); color: var(--ink); }
+  .m-yellow .fmt, .m-pink .fmt { background: var(--ink); color: var(--hl); }
+
+  .m-nahyeah { padding: 0; gap: 0; overflow: hidden; }
+  .m-nahyeah .fmt { margin: var(--space-s) var(--space-m) var(--space-xs); }
+  .panel { display: grid; grid-template-columns: 4rem 1fr; align-items: center; gap: var(--space-s); padding: var(--space-m); border-top: 2px solid var(--text); }
+  .panel code { font-size: var(--step-1); font-weight: var(--weight-bold); display: block; }
+  .panel small { color: var(--muted); }
+  .hand { font-size: 2.75rem; line-height: 1; text-align: center; }
+  .nah { background: color-mix(in srgb, var(--pink) 22%, var(--surface)); }
+  .nah code { text-decoration: line-through 3px var(--pink); }
+  .yeah { background: color-mix(in srgb, var(--accent) 18%, var(--surface)); }
+
+  .meter li { display: grid; grid-template-columns: 8.5rem 1fr 2.5rem; align-items: center; gap: var(--space-2xs); font-size: var(--step--1); }
+  .meter li + li { margin-top: var(--space-2xs); }
+  .meter meter { width: 100%; height: 0.9rem; }
+  .meter b { font-family: var(--font-mono); text-align: right; }
+
+  .lineup { display: flex; flex-wrap: wrap; gap: var(--space-3xs); }
+  .lineup li { display: inline-flex; align-items: baseline; gap: 0.35em; padding: 0.2em 0.5em; border: 1px dashed var(--border-strong); border-radius: var(--radius-s);
+    background: repeating-linear-gradient(0deg, transparent 0 7px, color-mix(in srgb, var(--text) 7%, transparent) 7px 8px); }
+  .lineup li small { display: none; }
+  .lineup li:hover small, .lineup li:focus-within small { display: inline; }
+  .lineup code { font-weight: var(--weight-bold); color: var(--pink-ink); }
+  .lineup small, .stages small { color: var(--muted); font-size: var(--step--2); }
+  .mug { font: var(--step--2)/1 var(--font-mono); color: var(--muted); }
+
+  .brain li { padding: var(--space-xs); border-radius: var(--radius-s); background: var(--term); color: var(--term-text); }
+  .brain li + li { margin-top: var(--space-3xs); }
+  .lvl-1 { box-shadow: 0 0 6px var(--term-text); }
+  .lvl-2 { box-shadow: 0 0 12px var(--term-text); }
+  .lvl-3 { box-shadow: 0 0 18px var(--pink); }
+  .lvl-4 { box-shadow: 0 0 28px var(--hl), 0 0 8px var(--pink); color: var(--hl); font-weight: var(--weight-bold); }
+
+  .stages { counter-reset: s; }
+  .stages li { counter-increment: s; display: grid; grid-template-columns: 1.8rem 1fr; column-gap: var(--space-2xs); }
+  .stages li::before { content: counter(s); grid-row: span 2; font: var(--weight-bold) var(--step-1)/1.2 var(--font-mono); color: var(--accent); }
+  .stages li:last-child::before { content: "★"; color: var(--pink); }
+  .stages li + li { margin-top: var(--space-2xs); }
+
+  .checks li::before { content: "☑ "; color: var(--accent); }
+  .twist { padding: var(--space-xs); border-left: 3px solid var(--pink); background: var(--bg); }
+
+  .chat { display: grid; gap: var(--space-3xs); }
+  .chat p { max-width: 90%; padding: 0.4em 0.75em; border-radius: 1rem; font-size: var(--step--1); }
+  .chat .me { justify-self: end; background: var(--accent); color: var(--accent-contrast); border-bottom-right-radius: 0.2rem; }
+  .chat .them { justify-self: start; background: var(--term); color: var(--term-text); font-family: var(--font-mono); border-bottom-left-radius: 0.2rem; }
+
+  .odo { display: flex; gap: 4px; }
+  .odo span { display: grid; place-items: center; width: 2.6rem; height: 3.4rem; border-radius: var(--radius-s);
+    background: linear-gradient(var(--ink) 48%, #000 50%, var(--ink) 52%); color: var(--hl); font: var(--weight-bold) 2rem/1 var(--font-mono); }
+
+  .m-purge { background: var(--term); color: var(--term-text); }
+  .m-purge .fmt { background: var(--term-text); color: var(--term); }
+  .m-purge .punch code { color: var(--hl); }
+
+  .m-vs table { width: 100%; border-collapse: collapse; font-size: var(--step--1); }
+  .m-vs th, .m-vs td { padding: 0.4em 0.3em; border-bottom: var(--hairline); text-align: left; }
+  .m-vs td { font-family: var(--font-mono); }
+  .m-vs thead th { font: var(--step--2)/1.4 var(--font-mono); text-transform: uppercase; color: var(--muted); }
+
+  .m-power { background: var(--term); color: var(--term-text); }
+  .m-power .fmt { background: var(--hl); color: var(--ink); }
+  .m-power h3 { color: #FFFFFF; }
+  .m-hours { column-span: all; }
+
+  .log { border: var(--hairline); border-radius: var(--radius-m); background: var(--surface); }
+  .log + .log { margin-top: var(--space-s); }
+  .log summary { cursor: pointer; padding: var(--space-s) var(--space-m); font: var(--weight-medium) var(--step-0)/1.4 var(--font-mono); }
+  .log ol { max-height: 32rem; overflow: auto; padding: 0 var(--space-m) var(--space-m); counter-reset: l; font-size: var(--step--1); }
+  .log li { counter-increment: l; display: flex; align-items: baseline; gap: var(--space-2xs); padding-block: 2px; border-bottom: 1px dotted var(--border); }
+  .log li::before { content: counter(l); flex: 0 0 2.6rem; color: var(--muted); font: var(--step--2)/1.9 var(--font-mono); text-align: right; }
+  .log li code { flex: 1; min-width: 0; }
+  .log time { font: var(--step--2)/1.9 var(--font-mono); color: var(--muted); }
+  .times { font: var(--weight-bold) var(--step--2)/1.9 var(--font-mono); color: var(--pink-ink); }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .cursor { animation: blink 1.1s steps(1) infinite; }
+    .marquee-track { animation: scroll 40s linear infinite; }
+    .marquee:hover .marquee-track { animation-play-state: paused; }
+    .lvl-4 { animation: glow 2.4s ease-in-out infinite alternate; }
+    .m-pink:hover .big { animation: wobble 0.5s ease-in-out 2; }
+  }
+  @keyframes blink { 50% { opacity: 0; } }
+  @keyframes scroll { to { translate: -50% 0; } }
+  @keyframes glow { to { box-shadow: 0 0 40px var(--hl), 0 0 14px var(--pink); } }
+  @keyframes wobble { 25% { rotate: -6deg; } 75% { rotate: 6deg; } }
+</style>

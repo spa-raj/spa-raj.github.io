@@ -9,3 +9,4 @@ dist/
 .pii-patterns
 PLAN.md
 docs/
+.history-deny
