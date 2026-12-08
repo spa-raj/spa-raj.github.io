@@ -12,6 +12,9 @@ const items = [
   { label: "Projects", href: "#projects" },
   { label: "Contact", href: "#contact" },
 ];
+/** Standalone pages: absolute paths, never prefixed with base. */
+const pages = [{ label: "Bash history", href: "/bash-history" }];
+const here = Astro.url.pathname.replace(/\.html$/, "").replace(/\/$/, "");
 ---
 <header class="site-header">
   <div class="wrap header-row">
@@ -19,6 +22,7 @@ const items = [
     <nav aria-label="Sections">
       <ul>
         {items.map((i) => <li><a href={base + i.href}>{i.label}</a></li>)}
+        {pages.map((p) => <li><a class="nav-page" href={p.href} aria-current={here === p.href ? "page" : undefined}>{p.label}</a></li>)}
       </ul>
     </nav>
     <button type="button" class="theme-toggle" hidden aria-label="Switch to dark theme"><Icon name="theme" /></button>

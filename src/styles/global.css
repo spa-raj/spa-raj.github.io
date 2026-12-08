@@ -159,6 +159,9 @@ main:focus { outline: none; }
   transition: color var(--dur-fast) var(--ease-out), box-shadow var(--dur-fast) var(--ease-out);
 }
 .site-header nav a:hover, .site-header nav a:focus-visible { color: var(--text); box-shadow: inset 0 -2px var(--accent); }
+.site-header nav a.nav-page { font-family: var(--font-mono); color: var(--accent); }
+.site-header nav a.nav-page::before { content: "$ "; color: var(--muted); }
+.site-header nav a[aria-current="page"] { color: var(--text); box-shadow: inset 0 -2px var(--accent); }
 @media (max-width: 39.99rem) {
   .site-header nav { justify-content: flex-start; }
   .site-header ul {
@@ -167,6 +170,7 @@ main:focus { outline: none; }
     mask-image: linear-gradient(to right, #000 85%, transparent);
     padding-inline-end: var(--space-l);
   }
+  .site-header li:has(> .nav-page) { order: -1; }
 }
 .theme-toggle {
   flex: none; display: inline-grid; place-items: center;
