@@ -4,8 +4,9 @@ Personal portfolio of Sparsh Raj (Backend & Platform Engineer), served at <https
 
 ## Stack
 
-- **Astro** with static output. The page is pre-rendered HTML with inlined CSS, and it ships no client JS apart from a tiny inline theme toggle.
-- **System fonts only**, so the page makes no third-party requests.
+- **Astro** with static output. The page is pre-rendered HTML with inlined CSS, and it ships no client JS apart from a tiny inline theme toggle and a tiny inline visitor counter.
+- **System fonts only.** The only third-party requests go to GoatCounter for the cookie-free visitor count (`src/components/analytics.ts`); the CSP allows nothing else.
+- **Visitor count:** every page sends one hit; the home footer shows the site-wide unique-visitor total. To stop counting your own browser, open `https://sparshraj.me/#toggle-goatcounter` once in it (again to undo). Automated browsers and localhost are never counted.
 - **Build-time data layer:** `scripts/fetch-github.mjs` runs as `prebuild` and writes public, non-fork repo metadata (stars, language, homepage, last push) to `src/data/github.json`. If the API is unreachable, it keeps the last good file (or writes an empty one) and the build carries on.
 - **Hosting:** GitHub Pages behind the custom domain in `public/CNAME`, with HTTPS from GitHub.
 

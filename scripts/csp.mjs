@@ -22,6 +22,8 @@ import { fileURLToPath } from "node:url";
 
 const DIST = resolve(dirname(fileURLToPath(import.meta.url)), "../dist");
 const DATA_TYPES = new Set(["application/ld+json", "application/json"]);
+// Cookie-free visitor counter (src/components/analytics.ts): hit pixel + total counter.
+const ANALYTICS = "https://sparshraj.goatcounter.com";
 
 async function* walk(dir) {
   for (const e of await readdir(dir, { withFileTypes: true })) {
@@ -46,9 +48,9 @@ function buildPolicy(scriptHashes, styleHashes) {
     "default-src 'none'",
     `script-src ${list(scriptHashes)}`,
     `style-src ${list(styleHashes)}`,
-    "img-src 'self'",
+    `img-src 'self' ${ANALYTICS}`,
     "font-src 'none'",
-    "connect-src 'none'",
+    `connect-src ${ANALYTICS}`,
     "base-uri 'none'",
     "form-action 'none'",
     "manifest-src 'self'",

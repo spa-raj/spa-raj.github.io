@@ -2,6 +2,7 @@
 import "../styles/global.css";
 import Header from "../components/Header.astro";
 import { themeScript } from "../components/themeScript";
+import { analyticsScript } from "../components/analytics";
 import { site } from "../data/site";
 
 interface Props {
@@ -41,6 +42,7 @@ const ldJson = JSON.stringify(ld).replace(/</g, "\\u003c");
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="color-scheme" content="light dark" />
     <script is:inline set:html={themeScript}></script>
+    <script is:inline set:html={analyticsScript}></script>
     <title>{title}</title>
     <meta name="description" content={description} />
     <meta name="theme-color" content="#FAFAF7" media="(prefers-color-scheme: light)" />
