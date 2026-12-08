@@ -9,10 +9,18 @@ interface Props {
   description?: string;
   /** Home page gets canonical, OG/Twitter and JSON-LD; other pages get noindex. */
   home?: boolean;
+  /** Link-preview card for a standalone page (absolute URLs). Pages with it are indexable. */
+  og?: { url: string; image: string; imageAlt: string };
 }
-const { title = site.seo.title, description = site.seo.description, home = false } = Astro.props;
+const { title = site.seo.title, description = site.seo.description, home = false, og } = Astro.props;
 const { seo, profile, links } = site;
 const ogImage = "https://sparshraj.me/og.png";
+const share = home
+  ? { url: site.seo.url, title: site.seo.ogTitle, description: site.seo.ogDescription, image: ogImage,
+      imageAlt: "Sparsh Raj, Backend & Platform Engineer", type: "profile" }
+  : og
+    ? { url: og.url, title, description, image: og.image, imageAlt: og.imageAlt, type: "article" }
+    : null;
 
 const ld = {
   "@context": "https://schema.org",
@@ -38,25 +46,25 @@ const ldJson = JSON.stringify(ld).replace(/</g, "\\u003c");
     <meta name="theme-color" content="#FAFAF7" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#0E1012" media="(prefers-color-scheme: dark)" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    {home ? (
+    {share ? (
       <>
-        <link rel="canonical" href={seo.url} />
-        <meta property="og:type" content="profile" />
+        <link rel="canonical" href={share.url} />
+        <meta property="og:type" content={share.type} />
         <meta property="og:site_name" content={profile.name} />
-        <meta property="og:url" content={seo.url} />
-        <meta property="og:title" content={seo.ogTitle} />
-        <meta property="og:description" content={seo.ogDescription} />
-        <meta property="og:image" content={ogImage} />
+        <meta property="og:url" content={share.url} />
+        <meta property="og:title" content={share.title} />
+        <meta property="og:description" content={share.description} />
+        <meta property="og:image" content={share.image} />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
-        <meta property="og:image:alt" content="Sparsh Raj, Backend & Platform Engineer" />
+        <meta property="og:image:alt" content={share.imageAlt} />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:site" content="@spar_raj" />
-        <meta name="twitter:title" content={seo.ogTitle} />
-        <meta name="twitter:description" content={seo.ogDescription} />
-        <meta name="twitter:image" content={ogImage} />
-        <meta name="twitter:image:alt" content="Sparsh Raj, Backend & Platform Engineer" />
-        <script is:inline type="application/ld+json" set:html={ldJson}></script>
+        <meta name="twitter:title" content={share.title} />
+        <meta name="twitter:description" content={share.description} />
+        <meta name="twitter:image" content={share.image} />
+        <meta name="twitter:image:alt" content={share.imageAlt} />
+        {home && <script is:inline type="application/ld+json" set:html={ldJson}></script>}
       </>
     ) : (
       <meta name="robots" content="noindex" />
